@@ -1,0 +1,615 @@
+{
+  "version": 1,
+  "updated": "2026-12-05T19:27:38.582Z",
+  "packages": [
+    {
+      "id": "2026-12-05T17:30:00.000Z|period:ko2",
+      "kind": "ko2",
+      "publishedAt": "2026-12-05T18:38:32.518Z",
+      "kickOff": "2026-12-05T17:30:00.000Z",
+      "flash": "SECOND HALF",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ko2",
+          "kind": "breaking",
+          "title": "SECOND HALF",
+          "strap": "SECOND HALF: St. Mirren 0-1 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "The second half is under way in St. Mirren against Hearts. Let's go to Gregor Moffat at The Marbill Coaches Stadium.",
+              "audio": "audio/5e85e8d4c29e.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ko2",
+          "kind": "breaking",
+          "title": "SECOND HALF",
+          "strap": "SECOND HALF: St. Mirren 0-1 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "We are underway again here for the final time tonight in the Scottish Premiership with St. Mirren 0, Hearts 1. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "St. Mirren",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 1,
+                "competition": "Scottish Premiership",
+                "status": "SECOND HALF",
+                "homeScorers": [],
+                "awayScorers": [
+                  "Ramsay 41' og"
+                ]
+              },
+              "audio": "audio/e2f9f1c2fc14.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05T17:30:00.000Z|goal:away:P. Kaboré:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-05T18:43:36.887Z",
+      "kickOff": "2026-12-05T17:30:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:away:P. Kaboré:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: St. Mirren 0-0 Hearts - P. Kaboré 50'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in St. Mirren against Hearts. Let's go straight to Gregor Moffat at The Marbill Coaches Stadium.",
+              "audio": "audio/0f25c5eca4f3.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:away:P. Kaboré:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: St. Mirren 0-0 Hearts - P. Kaboré 50'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It is a mess again from the St. Mirren defence as a cross to the back post is helped back across by Laurent Mendy for an almost own goal before P. Kaboré is there to help it in! St. Mirren 0, Hearts 0. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "St. Mirren",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "LIVE 50'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/dffbc0b4d6f8.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05T17:30:00.000Z|goal:away:Cláudio Braga:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-05T18:54:39.988Z",
+      "kickOff": "2026-12-05T17:30:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:away:Cláudio Braga:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: St. Mirren 0-0 Hearts - Cláudio Braga 61'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in St. Mirren against Hearts. Let's go straight to Gregor Moffat at The Marbill Coaches Stadium.",
+              "audio": "audio/0f25c5eca4f3.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:away:Cláudio Braga:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: St. Mirren 0-0 Hearts - Cláudio Braga 61'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's a goal for Hearts: Cláudio Braga from the penalty spot, on 61 minutes, and it's St. Mirren 0, Hearts 0. Hearts have been knocking on the door, with 60 per cent of the ball and four shots on target to one. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "St. Mirren",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "LIVE 61'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/58f53cbf064d.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05T17:30:00.000Z|goal:away:T. Renaud:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-05T19:13:46.110Z",
+      "kickOff": "2026-12-05T17:30:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:away:T. Renaud:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: St. Mirren 0-0 Hearts - T. Renaud 81'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in St. Mirren against Hearts. Let's go straight to Gregor Moffat at The Marbill Coaches Stadium.",
+              "audio": "audio/0f25c5eca4f3.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:away:T. Renaud:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: St. Mirren 0-0 Hearts - T. Renaud 81'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "Oh, he's caught that sweetly! That's how you make your return, scored by T. Renaud on 81 minutes. The score is now St. Mirren 0, Hearts 0. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "St. Mirren",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "LIVE 81'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/bdadfc5929a0.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05T17:30:00.000Z|goal:away:J. McPake:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-05T19:17:44.219Z",
+      "kickOff": "2026-12-05T17:30:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:away:J. McPake:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: St. Mirren 0-0 Hearts - J. McPake 83'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in St. Mirren against Hearts. Let's go straight to Gregor Moffat at The Marbill Coaches Stadium.",
+              "audio": "audio/0f25c5eca4f3.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:away:J. McPake:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: St. Mirren 0-0 Hearts - J. McPake 83'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "Oh, he has caught that sweetly with a delightful dink over the stranded goalie after Josh McPake picks the pocket of Richard King! The score is St. Mirren 0, Hearts 0. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "St. Mirren",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "LIVE 83'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/09a1d5ef2842.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05T17:30:00.000Z|period:ft",
+      "kind": "ft",
+      "publishedAt": "2026-12-05T19:27:38.582Z",
+      "kickOff": "2026-12-05T17:30:00.000Z",
+      "flash": "FULL TIME",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ft",
+          "kind": "breaking",
+          "title": "FULL TIME",
+          "strap": "FULL TIME: St. Mirren 0-5 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "It's full time in St. Mirren against Hearts. Let's go to Gregor Moffat at The Marbill Coaches Stadium.",
+              "audio": "audio/ea28331b86ca.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ft",
+          "kind": "breaking",
+          "title": "FULL TIME",
+          "strap": "FULL TIME: St. Mirren 0-5 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It has finished St. Mirren 0, Hearts 5 here in Paisley! The remaining home supporters are jeering while the away end celebrates another sensational, free-flowing display. Hearts have had 55 per cent of the ball. On shots it's St. Mirren 10, Hearts 16, and 3 to 6 on target. Back to you in the studio.",
+              "graphic": {
+                "type": "stats",
+                "home": "St. Mirren",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 5,
+                "competition": "Scottish Premiership",
+                "status": "FULL TIME",
+                "rows": [
+                  {
+                    "label": "POSSESSION",
+                    "home": 45,
+                    "away": 55,
+                    "percent": true
+                  },
+                  {
+                    "label": "SHOTS",
+                    "home": 10,
+                    "away": 16
+                  },
+                  {
+                    "label": "ON TARGET",
+                    "home": 3,
+                    "away": 6
+                  },
+                  {
+                    "label": "CORNERS",
+                    "home": 4,
+                    "away": 5
+                  },
+                  {
+                    "label": "SAVES",
+                    "home": 3,
+                    "away": 3
+                  },
+                  {
+                    "label": "FOULS",
+                    "home": 15,
+                    "away": 12
+                  }
+                ]
+              },
+              "audio": "audio/5d0406590e3c.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
