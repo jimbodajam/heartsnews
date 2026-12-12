@@ -1,0 +1,1639 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-12T18:30:49.300Z",
+  "generatedBy": "Gemini (gemini-flash-lite-latest), checked by Gemini (gemini-flash-lite-latest)",
+  "channel": {
+    "name": "HEARTS NEWS 24",
+    "club": "Heart of Midlothian",
+    "colours": {
+      "primary": "#6d1a2a",
+      "secondary": "#f2efe6",
+      "accent": "#e0b13a"
+    }
+  },
+  "presenters": [
+    {
+      "id": "isla",
+      "name": "Isla Brodie",
+      "role": "Presenter",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_emma"
+      },
+      "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+      "look": {
+        "build": "female",
+        "skin": "#e8b796",
+        "hair": "#8a4b2a",
+        "hairStyle": "bob",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "fraser",
+      "name": "Fraser Lennox",
+      "role": "Presenter",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_george"
+      },
+      "persona": "Co-anchor and resident old-timer, 61. Came through the Hearts youth ranks in the 1980s but never made the first team, and has watched from the Wheatfield Stand ever since. Old school: hates VAR with a passion, distrusts xG and 'laptop football', rates grit, wingers who beat their man, and centre-halves who head it. Nostalgic about the Jim Jefferies era and the 1998 Scottish Cup. Gruff but warm, prone to 'in my day'. Reads the news straight; his opinions come out in discussion.",
+      "leanings": [
+        "always backs the academy players and anyone who came through the ranks",
+        "sceptical of the manager's in-game changes and late substitutions",
+        "rates a centre-half who heads it over one who plays it out from the back",
+        "VAR is ruining the game"
+      ],
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#b9b4ad",
+        "hairStyle": "bald",
+        "glasses": true,
+        "suit": "#26262e",
+        "shirt": "#f2efe6",
+        "tie": "#6d1a2a"
+      }
+    },
+    {
+      "id": "ross",
+      "formerIds": [
+        "ally"
+      ],
+      "name": "Ross Dunbar",
+      "role": "Transfer Centre",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_lewis"
+      },
+      "persona": "Transfer Centre reporter, 26. Tactics nerd: talks about pressing triggers, inverted full-backs, xG and progressive carries. Obsessed with Fantasy Premier League and the SPFL fantasy game, always picking 'differentials'. Loves a rumour, gets excited quickly, winds Fraser up on purpose. Supports VAR.",
+      "leanings": [
+        "trusts the numbers over reputation, when there are numbers to go on",
+        "gets excited by every new signing and is quick to call a rumour a done deal",
+        "backs the manager's tactical ideas, especially the press and the inverted full-backs"
+      ],
+      "look": {
+        "skin": "#c98e6a",
+        "hair": "#1a1416",
+        "hairStyle": "quiff",
+        "suit": "#3a3d4a",
+        "shirt": "#c9d6ea",
+        "tie": "#e0b13a"
+      }
+    },
+    {
+      "id": "kirsty",
+      "name": "Kirsty Reid",
+      "role": "Match Analyst",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_isabella"
+      },
+      "persona": "Match analyst, 34, former Hearts Women midfielder. Straight-talking and evidence-led, explains the game clearly without jargon. Champions the women's team, and is the voice of reason between Fraser and Ross.",
+      "leanings": [
+        "evidence first: won't judge a player on one game",
+        "cautious about rushing players back from injury",
+        "always makes the case for Hearts Women getting more attention"
+      ],
+      "look": {
+        "build": "female",
+        "skin": "#8d5a3b",
+        "hair": "#2a1a14",
+        "hairStyle": "long",
+        "glasses": true,
+        "suit": "#6d1a2a",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "gregor",
+      "name": "Gregor Moffat",
+      "role": "At the ground",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_daniel",
+        "speed": 1.1
+      },
+      "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+      "look": {
+        "skin": "#e6ad8c",
+        "hair": "#a39d94",
+        "hairStyle": "short",
+        "suit": "#3c5068",
+        "shirt": "#c9d6ea",
+        "tie": "#26262e",
+        "coat": true,
+        "scarf": "#6d1a2a",
+        "headset": true
+      }
+    },
+    {
+      "id": "vo-lily",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_lily"
+      },
+      "look": {
+        "skin": "#e8b796",
+        "hair": "#8a4b2a",
+        "hairStyle": "long",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-alice",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_alice"
+      },
+      "look": {
+        "skin": "#e8b796",
+        "hair": "#2a1a14",
+        "hairStyle": "bob",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-daniel",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_daniel"
+      },
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#3a2a20",
+        "hairStyle": "short",
+        "suit": "#26262e",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-fable",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_fable"
+      },
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#3a2a20",
+        "hairStyle": "short",
+        "suit": "#26262e",
+        "shirt": "#f2efe6"
+      }
+    }
+  ],
+  "ticker": [
+    "Who will win Hearts vs Borac? Our writers predict big Conference League clash at Tynecastle - Daily Record",
+    "Transfer news LIVE as Celtic and Rangers plus Hearts, Hibs and Aberdeen eye signings - Daily Record",
+    "Heart of Midlothian vs Motherwell: Spread - Coinbase",
+    "Heart of Midlothian vs Motherwell: Scottish Premiership updates & match report - BBC",
+    "Pafos vs. Heart of Midlothian Live - CBS Sports",
+    "Big Hearts Winter Appeal: A Message from Craig Halkett - heartsfc.co.uk",
+    "Hearts vs Spartans: SWPL game postponed because of a frozen pitch - BBC",
+    "Hearts answer critics with Tynecastle improvement but European hero still favours Celtic goal - Edinburgh Evening News",
+    "Next: Hearts v Motherwell - Sunday"
+  ],
+  "segments": [
+    {
+      "id": "headlines",
+      "kind": "headlines",
+      "title": "The Headlines",
+      "strap": "Motherwell identify ‘electric’ Hearts quartet to tame as Steelmen…",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Good evening, and welcome to Hearts News 24 as our match build-up continues ahead of tomorrow afternoon's visit of Motherwell to Tynecastle in the Scottish Premiership.",
+          "link": "welcome",
+          "audio": "audio/feacee5220e4.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Motherwell are heading to Gorgie for tomorrow's three o'clock kick-off as part of the intense bottom six battle in the Scottish Premiership. The North Lanarkshire side have been studying footage of an electric Hearts quartet as they look to establish an escape plan from the lower reaches of the table.",
+          "graphic": {
+            "type": "frontpage",
+            "outlet": "evening-news",
+            "paper": "Evening News",
+            "headline": "Motherwell identify ‘electric’ Hearts quartet to tame as Steelmen establish escape plan from bottom six pack"
+          },
+          "audio": "audio/901dbac08b1d.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Defender Craig Halkett has delivered an important message regarding the Big Hearts Winter Appeal as the festive fixture schedule ramps up. He is calling on supporters to support the charity's vital emergency work and community support during the most challenging time of the year.",
+          "graphic": {
+            "type": "headline",
+            "title": "Big Hearts Winter Appeal: A Message from Craig Halkett",
+            "source": "heartsfc.co.uk",
+            "icon": "mic",
+            "face": "faces/craig-halkett.png"
+          },
+          "audio": "audio/724aaf1f4c6a.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Still to come this evening, Kirsty has the full match preview and opposition focus, while Fraser and Ross will be locking horns with their score predictions for tomorrow.",
+          "link": "comingUp",
+          "audio": "audio/6a86a31c843e.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-s45b604",
+      "kind": "story",
+      "title": "Big Hearts Winter Appeal: A Message from Craig Halkett",
+      "strap": "Big Hearts Winter Appeal: A Message from Craig Halkett",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Back to our top story, Fraser, and Craig Halkett sharing a powerful message for the Big Hearts Winter Appeal.",
+          "graphic": {
+            "type": "headline",
+            "title": "Big Hearts Winter Appeal: A Message from Craig Halkett",
+            "source": "heartsfc.co.uk",
+            "icon": "mic",
+            "face": "faces/craig-halkett.png"
+          },
+          "audio": "audio/4b73350f8af6.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "As we have been reporting, Halkett highlights how tough this festive period can be for families and supporters facing hardship.",
+          "audio": "audio/b26e5647cfa0.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "He is urging fans to back the charity's winter efforts. What more did the club website share about this?",
+          "audio": "audio/56dbc5dc923e.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "According to the official site, staff and volunteers provide emergency support and a welcoming space during the coldest months, and I now think this winter appeal is the most important community effort by the players.",
+          "audio": "audio/cf8f078a1546.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "A vital message indeed. Now let us cross to Kirsty in the Match Centre for a look at the latest results, the table, and tomorrow's fixture.",
+          "link": "handover",
+          "audio": "audio/b5b4e9118d33.mp3"
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "kind": "match",
+      "title": "Match Centre",
+      "strap": "Hearts v Motherwell - Sunday",
+      "scene": "touchscreen",
+      "presenters": [
+        "kirsty"
+      ],
+      "lines": [
+        {
+          "speaker": "kirsty",
+          "text": "Hearts come into this match after winning one-zero at home against Borac BB in the UEFA Conference League two days ago.",
+          "graphic": {
+            "type": "result",
+            "home": "Hearts",
+            "away": "Borac BB",
+            "homeScore": 1,
+            "awayScore": 0,
+            "competition": "UEFA Conference League",
+            "status": "FULL TIME",
+            "homeScorers": [
+              "McPake 90'+3"
+            ],
+            "awayScorers": []
+          },
+          "audio": "audio/474362b497b8.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Blair Spittal and Stuart Findlay each have nine Hearts goals and could reach ten in this match.",
+          "audio": "audio/815a65b3f76f.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "In the Scottish Premiership, Hearts are third with thirty-two points, eight points behind second place Celtic.",
+          "graphic": {
+            "type": "table",
+            "title": "League Table",
+            "highlight": "Hearts",
+            "rows": [
+              {
+                "pos": 1,
+                "team": "Rangers",
+                "played": 17,
+                "gd": 19,
+                "pts": 42
+              },
+              {
+                "pos": 2,
+                "team": "Celtic",
+                "played": 17,
+                "gd": 25,
+                "pts": 40
+              },
+              {
+                "pos": 3,
+                "team": "Hearts",
+                "played": 16,
+                "gd": 22,
+                "pts": 32
+              },
+              {
+                "pos": 4,
+                "team": "Falkirk",
+                "played": 18,
+                "gd": 5,
+                "pts": 26
+              },
+              {
+                "pos": 5,
+                "team": "Dundee Utd",
+                "played": 17,
+                "gd": -5,
+                "pts": 23
+              },
+              {
+                "pos": 6,
+                "team": "St. Johnstone",
+                "played": 17,
+                "gd": -6,
+                "pts": 20
+              },
+              {
+                "pos": 7,
+                "team": "Dundee",
+                "played": 18,
+                "gd": -11,
+                "pts": 20
+              },
+              {
+                "pos": 8,
+                "team": "St. Mirren",
+                "played": 18,
+                "gd": -16,
+                "pts": 20
+              },
+              {
+                "pos": 9,
+                "team": "Aberdeen",
+                "played": 18,
+                "gd": -7,
+                "pts": 18
+              },
+              {
+                "pos": 10,
+                "team": "Kilmarnock",
+                "played": 18,
+                "gd": -13,
+                "pts": 18
+              },
+              {
+                "pos": 11,
+                "team": "Motherwell",
+                "played": 17,
+                "gd": -5,
+                "pts": 17
+              },
+              {
+                "pos": 12,
+                "team": "Hibernian",
+                "played": 17,
+                "gd": -8,
+                "pts": 17
+              }
+            ]
+          },
+          "audio": "audio/0fe81b802d55.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Hearts face Motherwell in the Scottish Premiership tomorrow at three in the afternoon.",
+          "graphic": {
+            "type": "fixtures",
+            "title": "Next Match",
+            "fixtures": [
+              {
+                "date": "2026-12-13T15:00:00.000Z",
+                "home": "Hearts",
+                "away": "Motherwell",
+                "competition": "Scottish Premiership"
+              }
+            ]
+          },
+          "audio": "audio/bcb9b06653d6.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Hearts will be without five players through injury, including three confirmed absentees in Harry Milne, Craig Halkett, and Stephen Kingsley, plus two reported absentees in Calvin Miller and Malachi Fagan-Walcott.",
+          "audio": "audio/0ff3446afad6.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Now let us turn our attention to our visitors and examine Motherwell's recent form and tactical setup.",
+          "link": "handover",
+          "audio": "audio/045d61af08b8.mp3"
+        }
+      ]
+    },
+    {
+      "id": "opponent",
+      "kind": "opponent",
+      "title": "Focus on Motherwell",
+      "strap": "Hearts v Motherwell: the opposition",
+      "scene": "touchscreen",
+      "presenters": [
+        "kirsty"
+      ],
+      "lines": [
+        {
+          "speaker": "kirsty",
+          "text": "Motherwell recent form shows a loss and a draw, falling zero-one at home to Kilmarnock and drawing one-one away to Falkirk.",
+          "graphic": {
+            "type": "form",
+            "team": "Motherwell",
+            "results": [
+              {
+                "against": "Kilmarnock",
+                "score": "0-1",
+                "outcome": "L",
+                "venue": "H"
+              },
+              {
+                "against": "Falkirk",
+                "score": "1-1",
+                "outcome": "D",
+                "venue": "A"
+              }
+            ]
+          },
+          "audio": "audio/b34dc927b10f.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Head to head, in 324 league and cup meetings Hearts have won 157, drawn 68 and lost 99. At home it's 88 wins, 38 draws and 33 defeats. The last time Hearts beat Motherwell was in October twenty twenty-six, two-nil away. The biggest win was seven-one, in December nineteen fifty-five.",
+          "graphic": {
+            "type": "headtohead",
+            "team": "Motherwell",
+            "venue": "H",
+            "all": {
+              "played": 324,
+              "won": 157,
+              "drawn": 68,
+              "lost": 99
+            },
+            "atVenue": {
+              "played": 159,
+              "won": 88,
+              "drawn": 38,
+              "lost": 33
+            },
+            "lastWin": {
+              "date": "OCT 2026",
+              "score": "2-0",
+              "venue": "A"
+            },
+            "biggestWin": {
+              "date": "DEC 1955",
+              "score": "7-1",
+              "venue": "H"
+            },
+            "recent": [
+              {
+                "outcome": "W",
+                "score": "2-0",
+                "venue": "A"
+              },
+              {
+                "outcome": "D",
+                "score": "1-1",
+                "venue": "A"
+              },
+              {
+                "outcome": "W",
+                "score": "3-1",
+                "venue": "H"
+              },
+              {
+                "outcome": "D",
+                "score": "0-0",
+                "venue": "A"
+              },
+              {
+                "outcome": "D",
+                "score": "3-3",
+                "venue": "H"
+              }
+            ]
+          },
+          "audio": "audio/499d52f85b71.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Motherwell used a four-two-three-one formation in their last match, with Paulsen in goal and Palmer-Houlden leading the attack.",
+          "graphic": {
+            "type": "formation",
+            "label": "LAST XI",
+            "team": "Motherwell",
+            "formation": "4-2-3-1",
+            "rows": [
+              [
+                "Paulsen"
+              ],
+              [
+                "Sparrow",
+                "Girdwood-Reich",
+                "McGinn",
+                "Longelo"
+              ],
+              [
+                "Priestman",
+                "Hodge"
+              ],
+              [
+                "Maswanhise",
+                "Fadinger",
+                "Kanga"
+              ],
+              [
+                "Palmer-Houlden"
+              ]
+            ],
+            "ours": false
+          },
+          "audio": "audio/6e6e9ba035d4.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Hearts lined up in their last match in a four-four-two formation, featuring Reus in goal, alongside Altena, McCart, Findlay, and Borchgrevink.",
+          "graphic": {
+            "type": "formation",
+            "label": "LAST XI",
+            "team": "Hearts",
+            "formation": "4-4-2",
+            "rows": [
+              [
+                "Reus"
+              ],
+              [
+                "Altena",
+                "McCart",
+                "Findlay",
+                "Borchgrevink"
+              ],
+              [
+                "Kerjota",
+                "Spittal",
+                "Mendy",
+                "McPake"
+              ],
+              [
+                "Cláudio Braga",
+                "Kaboré"
+              ]
+            ],
+            "ours": true
+          },
+          "audio": "audio/f0de6e518ad9.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Moving on to our next in-depth story, let us hand back to Isla and Ross at the desk to discuss the manager's European ambitions.",
+          "link": "handover",
+          "audio": "audio/feab9ae25ddb.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-s8b9a2f",
+      "kind": "story",
+      "title": "Wouter Vrancken buzzing to keep Hearts Conference League dream alive as boss bemoans Borac tactic",
+      "strap": "Wouter Vrancken buzzing to keep Hearts Conference League dream alive…",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "ross"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "More now on that dramatic European finish, and Ross, the Hearts Standard lads have been looking back at the win over Borac.",
+          "graphic": {
+            "type": "headline",
+            "title": "Wouter Vrancken buzzing to keep Hearts Conference League dream alive as boss bemoans Borac tactic",
+            "source": "Daily Record",
+            "icon": "ball",
+            "face": "faces/wouter-vrancken.png"
+          },
+          "audio": "audio/7518d9e776af.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "They have, Isla, and it was certainly far from a classic, but the numbers show us that finding a way to win when the performance level drops is vital for squad management.",
+          "audio": "audio/89c54e71b978.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "The podcast noted it felt like everyone had an off night, yet they still got the job done.",
+          "audio": "audio/89e512bac55b.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "Exactly, and as I said yesterday, that late winner proves elite composure under intense continental pressure, which justifies holding out for a seven-figure valuation.",
+          "audio": "audio/28332b656de7.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Did the panel feel there were many talking points from the game itself?",
+          "audio": "audio/238ad3a48e33.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "Not really, because the game was so finely balanced that it was all about the result rather than the performance metrics, keeping their Conference League dream alive.",
+          "audio": "audio/766ce23a2344.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "And now their attention turns straight back to domestic action.",
+          "audio": "audio/f3b3073d989d.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "It does, and having the tactical depth to rotate the squad is going to be key as they prepare to face Motherwell tomorrow afternoon.",
+          "audio": "audio/62b2b61779f2.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "That tactical depth will be crucial. Fraser is standing by now for The Debate, where we will argue our cases and give our match predictions.",
+          "link": "handover",
+          "audio": "audio/dd6538cb94ed.mp3"
+        }
+      ]
+    },
+    {
+      "id": "debate",
+      "kind": "debate",
+      "title": "Predicting Hearts against Motherwell",
+      "strap": "Predicting Hearts against Motherwell",
+      "scene": "desk",
+      "presenters": [
+        "fraser",
+        "ross"
+      ],
+      "lines": [
+        {
+          "speaker": "ross",
+          "text": "My data says we take this easily tomorrow. Motherwell are sitting eleventh and our tactical pressing setup gives us the edge to win two-zero.",
+          "graphic": {
+            "type": "headline",
+            "title": "Predicting Hearts against Motherwell",
+            "icon": "mic"
+          },
+          "audio": "audio/1a2219b7e02d.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Two-zero? In my day you respected the opposition, Ross, especially when Motherwell's injuries give them something to prove. I'm going two-one to Hearts.",
+          "audio": "audio/b49eb2688108.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "The underlying metrics completely justify it. We are third in the table with a goal difference of twenty-two, while Motherwell are minus five.",
+          "audio": "audio/84fce13ea95e.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Laptops don't win matches on a cold December afternoon at Tynecastle. Give me grit, wingers who beat their man, and three points.",
+          "audio": "audio/0e0e3935a3a0.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "With six right predictions out of twelve, my numbers speak for themselves. We will beat Motherwell two-zero using tactical pressing.",
+          "graphic": {
+            "type": "predictions",
+            "fixture": "Hearts v Motherwell",
+            "picks": [
+              {
+                "name": "Fraser",
+                "pick": "2-1",
+                "record": "5 right (1 exact) from 12"
+              },
+              {
+                "name": "Ross",
+                "pick": "2-0",
+                "record": "6 right (1 exact) from 12"
+              }
+            ]
+          },
+          "audio": "audio/d796048575bb.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Well, my record is five right from twelve, and I say Hearts win two-one because our homegrown academy talent always answers the call.",
+          "graphic": {
+            "type": "predictions",
+            "fixture": "Hearts v Motherwell",
+            "picks": [
+              {
+                "name": "Fraser",
+                "pick": "2-1",
+                "record": "5 right (1 exact) from 12"
+              },
+              {
+                "name": "Ross",
+                "pick": "2-0",
+                "record": "6 right (1 exact) from 12"
+              }
+            ]
+          },
+          "audio": "audio/0a6bcc136551.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "We'll take a short break now. Stay with us.",
+          "audio": "audio/fb7b5591f16b.mp3"
+        }
+      ]
+    },
+    {
+      "id": "adverts-1",
+      "kind": "adverts",
+      "title": "Back after the break",
+      "strap": "",
+      "scene": "advert",
+      "presenters": [],
+      "lines": [
+        {
+          "speaker": "vo-lily",
+          "text": "Fancy a day out in Gorgie that doesn't involve a forty-minute queue for a pie?",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-0.png"
+          },
+          "audio": "audio/d9cbb1c00301.mp3"
+        },
+        {
+          "speaker": "vo-lily",
+          "text": "Come and meet the pigs, the goats and the rest of the gang at Gorgie Farm, a proper community farm right here in the city.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-1.png"
+          },
+          "audio": "audio/60081b798db6.mp3"
+        },
+        {
+          "speaker": "vo-lily",
+          "text": "Gorgie Farm. The only kids in Gorgie who are happy on a Monday.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-0.png"
+          },
+          "audio": "audio/6e0a309a65e2.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Ninety minutes of shouting at the referee builds up an appetite.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-0.png"
+          },
+          "audio": "audio/4a6f35de793d.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Whether it's a fish supper after the final whistle or a chippy on a cold Tuesday night, Gorgie Fish Bar has got you covered.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-1.png"
+          },
+          "audio": "audio/dbd330f5a1cf.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Salt and sauce? Of course. This is Edinburgh.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-1.png"
+          },
+          "audio": "audio/97bba4694c68.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Gorgie Fish Bar. Battered, never beaten.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-0.png"
+          },
+          "audio": "audio/89f1ec84edc6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-s9bd4c8",
+      "kind": "story",
+      "title": "Supporter Information: Motherwell (H)",
+      "strap": "Supporter Information: Motherwell (H)",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Welcome back to Hearts News 24.",
+          "audio": "audio/4d3404cb226c.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Let us return to our supporter information for tomorrow afternoon as Hearts prepare to welcome Motherwell to Tynecastle.",
+          "graphic": {
+            "type": "headline",
+            "title": "Supporter Information: Motherwell (H)",
+            "source": "heartsfc.co.uk",
+            "icon": "mic"
+          },
+          "audio": "audio/ae717a2cacac.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Fraser, we have the key operational details for fans heading to the match. What should supporters keep in mind for kick-off at three o'clock?",
+          "audio": "audio/c9b79a7ff5b9.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Well Isla, according to the official club website, turnstiles open at two, ticket office is open from ten until kick-off, and the Clubstore opens from nine.",
+          "audio": "audio/dd6e7dfabfe5.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "For those with hospitality or match tickets, the Eighteen74 Bar in the Main Stand is open from noon, and the Tynie Shop in the Wheatfield Stand will be open pre-match and at half-time.",
+          "audio": "audio/7cecadc92656.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "And there is also an important charitable presence around the stadium before the game, is there not?",
+          "audio": "audio/7587c7c0ada0.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Indeed, Big Hearts volunteers will be collecting donations and sharing information across the ground for their community work, accepting both cash and card.",
+          "audio": "audio/8fa82cf1e1e6.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Let's head over to Ross in the Transfer Centre.",
+          "link": "handover",
+          "audio": "audio/07f828c21dcd.mp3"
+        }
+      ]
+    },
+    {
+      "id": "transfers",
+      "kind": "transfers",
+      "title": "Transfer Centre",
+      "strap": "Transfer window opens in 20 days",
+      "scene": "transfer",
+      "presenters": [
+        "ross"
+      ],
+      "lines": [
+        {
+          "speaker": "ross",
+          "text": "Welcome back to the Transfer Centre. The window is currently closed, but we are counting down the days with just twenty left until it reopens.",
+          "graphic": {
+            "type": "headline",
+            "title": "Transfer window opens in 20 days",
+            "icon": "contract"
+          },
+          "audio": "audio/a36ba8638e37.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "That is all from the Transfer Centre for now. Let us cross back to Fraser for a look through the history books on this day.",
+          "link": "handover",
+          "audio": "audio/6edb15a811ce.mp3"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "kind": "history",
+      "title": "12th December",
+      "strap": "On this day in Hearts history - stats from London Hearts",
+      "scene": "museum",
+      "presenters": [
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "fraser",
+          "text": "Time for On This Day, our look back through the Hearts history books, and it's the 12th of December.",
+          "audio": "audio/55bf260c05d8.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "A Hearts great was born on this day in eighteen eighty-four: George Sinclair. He played for Hearts from nineteen oh-eight to nineteen twenty-one, making 351 appearances and scoring 47 goals.",
+          "graphic": {
+            "type": "birthdays",
+            "title": "Born on this day",
+            "rows": [
+              {
+                "name": "George Sinclair",
+                "years": "1908-21",
+                "apps": 351,
+                "goals": 47,
+                "star": true
+              },
+              {
+                "name": "Phil Stamp",
+                "years": "2002-05",
+                "apps": 80,
+                "goals": 6,
+                "star": false
+              },
+              {
+                "name": "Tepi Moilanen",
+                "years": "2003-05",
+                "apps": 26,
+                "goals": 0,
+                "star": false
+              },
+              {
+                "name": "John Gallacher",
+                "years": "1970-77",
+                "apps": 110,
+                "goals": 7,
+                "star": false
+              }
+            ]
+          },
+          "audio": "audio/879fc9483c94.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Also born on this day: Phil Stamp, Tepi Moilanen and John Gallacher.",
+          "graphic": {
+            "type": "birthdays",
+            "title": "Born on this day",
+            "rows": [
+              {
+                "name": "George Sinclair",
+                "years": "1908-21",
+                "apps": 351,
+                "goals": 47,
+                "star": true
+              },
+              {
+                "name": "Phil Stamp",
+                "years": "2002-05",
+                "apps": 80,
+                "goals": 6,
+                "star": false
+              },
+              {
+                "name": "Tepi Moilanen",
+                "years": "2003-05",
+                "apps": 26,
+                "goals": 0,
+                "star": false
+              },
+              {
+                "name": "John Gallacher",
+                "years": "1970-77",
+                "apps": 110,
+                "goals": 7,
+                "star": false
+              }
+            ]
+          },
+          "audio": "audio/9c8f0fc98f24.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "And on this day in twenty twenty, Hearts beat Queen of the South six-one in the league, at Tynecastle. One from Steven Naismith, two from Liam Boyce, one from Jamie Walker, one from Elliott Frear and one from Josh Ginnelly.",
+          "graphic": {
+            "type": "result",
+            "home": "Hearts",
+            "away": "Queen of the South",
+            "homeScore": 6,
+            "awayScore": 1,
+            "competition": "Championship",
+            "status": "12 DEC 2020",
+            "homeScorers": [
+              "Naismith 20'",
+              "Boyce 45' 46'",
+              "Walker 76'",
+              "Frear 82'",
+              "Ginnelly 90+0:32'"
+            ],
+            "awayScorers": [
+              "Obileye 72'"
+            ]
+          },
+          "audio": "audio/15ff39012872.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "On this date in eighteen ninety-six, Hearts beat Third Lanark five-one.",
+          "graphic": {
+            "type": "result",
+            "home": "Third Lanark",
+            "away": "Hearts",
+            "homeScore": 1,
+            "awayScore": 5,
+            "competition": "Division 1",
+            "status": "12 DEC 1896",
+            "homeScorers": [
+              "Beveridge"
+            ],
+            "awayScorers": [
+              "Robertson",
+              "Walker",
+              "Sharp",
+              "Taylor"
+            ]
+          },
+          "audio": "audio/475a1b60d152.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "And in twenty seventeen, Hearts beat Dundee two-nil.",
+          "graphic": {
+            "type": "result",
+            "home": "Hearts",
+            "away": "Dundee",
+            "homeScore": 2,
+            "awayScore": 0,
+            "competition": "Premiership",
+            "status": "12 DEC 2017",
+            "homeScorers": [
+              "Isma 30'",
+              "Berra 77'"
+            ],
+            "awayScorers": []
+          },
+          "audio": "audio/5bcab4dbcc8f.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Fascinating memories from Gorgie. Let us return to Isla and Ross now to break down the key match report stats from that European victory.",
+          "link": "handover",
+          "audio": "audio/288ae179d733.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-sf82c45",
+      "kind": "story",
+      "title": "Match Report: Hearts 1-0 FK Borac",
+      "strap": "Match Report: Hearts 1-0 FK Borac",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "ross"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Staying with the build-up and looking back at that dramatic European night, Ross, heartsfc.co.uk tells us Josh McPake made the difference against Borac.",
+          "graphic": {
+            "type": "headline",
+            "title": "Match Report: Hearts 1-0 FK Borac",
+            "source": "heartsfc.co.uk",
+            "icon": "ball"
+          },
+          "audio": "audio/e0550fce5fe7.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "That stoppage-time winner was pure quality. Pressing the last defender, lifting it over the keeper and sealing the one-zero win shows elite composure under immense pressure.",
+          "graphic": {
+            "type": "result",
+            "home": "Hearts",
+            "away": "FK Borac",
+            "homeScore": 1,
+            "awayScore": 0,
+            "competition": "MATCH REPORT",
+            "homeScorers": [
+              "Josh McPake"
+            ],
+            "awayScorers": []
+          },
+          "audio": "audio/ff40f3aad1e6.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Wouter Vrancken made a couple of changes from the side that beat St Mirren, didn't he?",
+          "audio": "audio/8250c9b3470f.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "He did, bringing in Blair Spittal and McPake, while Leart Kabashi missed out as he was ineligible. It highlights the squad depth needed to handle European football.",
+          "audio": "audio/c84aaceb6eba.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "And it keeps their Conference League dream alive. How does that impact their mindset for tomorrow's match against Motherwell?",
+          "audio": "audio/742b9b8da216.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "Momentum is everything. The metrics from that match prove their tactical setup is working, and they will take great confidence into the Premiership clash at three o'clock tomorrow.",
+          "audio": "audio/18a004b99dde.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Time for a quick break. Don't go anywhere.",
+          "audio": "audio/c7bef062bb81.mp3"
+        }
+      ]
+    },
+    {
+      "id": "adverts-2",
+      "kind": "adverts",
+      "title": "Back after the break",
+      "strap": "",
+      "scene": "advert",
+      "presenters": [],
+      "lines": [
+        {
+          "speaker": "vo-alice",
+          "text": "From the Wheatfield to the Roseburn, look the part on matchday.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/5794e725d5ef.mp3"
+        },
+        {
+          "speaker": "vo-alice",
+          "text": "Shirts, scarves, hats and gifts for every Jambo, young and old. Find them at the Hearts Club Store at Tynecastle Park, or online any time.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/a16a662cd46b.mp3"
+        },
+        {
+          "speaker": "vo-alice",
+          "text": "The Hearts Club Store. Wear your heart on your sleeve.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/40edbf8660ce.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "Between two cemeteries on Angle Park Terrace, there's a pub that's been pouring pints since Victorian times.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-0.png"
+          },
+          "audio": "audio/877e22afb2f9.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "The sign says the Athletic Arms. But nobody in Gorgie calls it that. It's the Diggers, after the gravediggers who used to stop in for one after a shift.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-0.png"
+          },
+          "audio": "audio/2d0d8bc78c3e.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "The Diggers. Dead good pints.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-1.png"
+          },
+          "audio": "audio/f3aba3cd2cd6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "fans",
+      "kind": "fans",
+      "title": "Fan Zone",
+      "strap": "What the supporters are saying",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Welcome back to Hearts News 24.",
+          "audio": "audio/4d3404cb226c.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "The fan base is buzzing after that dramatic late European winner, but everyone is fully focused on tomorrow's clash with Motherwell.",
+          "graphic": {
+            "type": "sentiment",
+            "score": 0.8,
+            "topics": [
+              "Motherwell match tomorrow",
+              "European drama",
+              "Hibs bottom of the league",
+              "Winter transfer window"
+            ]
+          },
+          "audio": "audio/0cb24ab6d648.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "The supporters down at Tynecastle are still buzzing after Josh McPake's late winner against Borac, but minds are firmly on Motherwell coming to Gorgie tomorrow.",
+          "graphic": {
+            "type": "headline",
+            "title": "SATF: On The Whistle - Hearts 1-0 Borac",
+            "source": "Scarves Around The Funnel",
+            "icon": "mic"
+          },
+          "audio": "audio/de116a1a1c9d.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "And Fraser, looking at the forums, the mood is certainly lively elsewhere in the Scottish Premiership too.",
+          "graphic": {
+            "type": "headline",
+            "title": "*** Other Scottish football match thread, for anyone who gives a ****",
+            "source": "Jambos Kickback: 135000 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/aada0e4c01df.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Well, the fans on Jambos Kickback are having a right good laugh at Hibs dropping to the bottom of the league, even if some of their logic takes a bit of believing.",
+          "graphic": {
+            "type": "headline",
+            "title": "To hibs.net - here is how we're feeling tonight ( merged )",
+            "source": "Jambos Kickback: 27900 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/16118ebd91bd.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Let us stick to our own backyard before you start rubbing salt in any wounds.",
+          "graphic": {
+            "type": "headline",
+            "title": "To hibs.net - here is how we're feeling tonight ( merged )",
+            "source": "Jambos Kickback: 27900 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/720e743cb972.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Fair enough, Isla, but the Hearts Standard lads put it best: it might not have been a vintage performance against Borac, but finding a way to win is what counts.",
+          "graphic": {
+            "type": "headline",
+            "title": "How Hearts kept Conference League dreams ALIVE with late drama | Hearts 1-0 Borac",
+            "source": "Hearts Standard",
+            "icon": "mic"
+          },
+          "audio": "audio/a016bc7ca656.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "They certainly had to grind it out, and the debate online now is turning towards how we handle the bottom-six pack starting tomorrow.",
+          "audio": "audio/8d33e719bd39.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Motherwell are coming here with an escape plan, but with their injuries, our lads need to seize the initiative right from the first whistle.",
+          "audio": "audio/716bc84068f8.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Our coverage here on Hearts News 24 continues around the clock. Stay with us for more build-up to tomorrow's clash against Motherwell.",
+          "link": "outro",
+          "audio": "audio/f604d0aa5408.mp3"
+        }
+      ]
+    }
+  ],
+  "sidebar": {
+    "highlight": "Hearts",
+    "next": {
+      "date": "2026-12-13T15:00:00.000Z",
+      "home": "Hearts",
+      "away": "Motherwell",
+      "competition": "Scottish Premiership"
+    },
+    "last": {
+      "home": "Hearts",
+      "away": "Borac BB",
+      "homeScore": 1,
+      "awayScore": 0,
+      "competition": "UEFA Conference League",
+      "date": "2026-12-10T20:00:00.000Z"
+    },
+    "table": [
+      {
+        "pos": 1,
+        "team": "Rangers",
+        "played": 17,
+        "gd": 19,
+        "pts": 42
+      },
+      {
+        "pos": 2,
+        "team": "Celtic",
+        "played": 17,
+        "gd": 25,
+        "pts": 40
+      },
+      {
+        "pos": 3,
+        "team": "Hearts",
+        "played": 16,
+        "gd": 22,
+        "pts": 32
+      },
+      {
+        "pos": 4,
+        "team": "Falkirk",
+        "played": 18,
+        "gd": 5,
+        "pts": 26
+      },
+      {
+        "pos": 5,
+        "team": "Dundee Utd",
+        "played": 17,
+        "gd": -5,
+        "pts": 23
+      }
+    ],
+    "tableLong": [
+      {
+        "pos": 1,
+        "team": "Rangers",
+        "played": 17,
+        "gd": 19,
+        "pts": 42
+      },
+      {
+        "pos": 2,
+        "team": "Celtic",
+        "played": 17,
+        "gd": 25,
+        "pts": 40
+      },
+      {
+        "pos": 3,
+        "team": "Hearts",
+        "played": 16,
+        "gd": 22,
+        "pts": 32
+      },
+      {
+        "pos": 4,
+        "team": "Falkirk",
+        "played": 18,
+        "gd": 5,
+        "pts": 26
+      },
+      {
+        "pos": 5,
+        "team": "Dundee Utd",
+        "played": 17,
+        "gd": -5,
+        "pts": 23
+      },
+      {
+        "pos": 6,
+        "team": "St. Johnstone",
+        "played": 17,
+        "gd": -6,
+        "pts": 20
+      },
+      {
+        "pos": 7,
+        "team": "Dundee",
+        "played": 18,
+        "gd": -11,
+        "pts": 20
+      },
+      {
+        "pos": 8,
+        "team": "St. Mirren",
+        "played": 18,
+        "gd": -16,
+        "pts": 20
+      },
+      {
+        "pos": 9,
+        "team": "Aberdeen",
+        "played": 18,
+        "gd": -7,
+        "pts": 18
+      },
+      {
+        "pos": 10,
+        "team": "Kilmarnock",
+        "played": 18,
+        "gd": -13,
+        "pts": 18
+      },
+      {
+        "pos": 11,
+        "team": "Motherwell",
+        "played": 17,
+        "gd": -5,
+        "pts": 17
+      },
+      {
+        "pos": 12,
+        "team": "Hibernian",
+        "played": 17,
+        "gd": -8,
+        "pts": 17
+      }
+    ]
+  },
+  "desk": {
+    "features": [
+      "s45b604",
+      "s8b9a2f",
+      "s9bd4c8",
+      "sf82c45"
+    ],
+    "top": [
+      "s4dd6dd",
+      "s3666c0",
+      "s034b8c",
+      "s77677b"
+    ],
+    "lead": "s4dd6dd",
+    "transfers": [
+      "s3666c0",
+      "s99c3a4",
+      "s8ccb09"
+    ],
+    "aired": [
+      "sbabed0",
+      "s45b604",
+      "s8b9a2f",
+      "s9bd4c8",
+      "sf82c45"
+    ],
+    "phase": "preview 2026-12-13T15:00:00.000Z Hearts v Motherwell",
+    "day": "2026-12-12",
+    "kind": "full"
+  }
+}

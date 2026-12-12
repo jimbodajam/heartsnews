@@ -1,0 +1,906 @@
+{
+  "version": 1,
+  "updated": "2026-12-10T21:55:46.787Z",
+  "packages": [
+    {
+      "id": "2026-12-10T20:00:00.000Z|club-lineup",
+      "kind": "lineup",
+      "publishedAt": "2026-12-10T18:47:56.426Z",
+      "kickOff": "2026-12-10T20:00:00.000Z",
+      "flash": "TEAM NEWS",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "ross",
+          "formerIds": [
+            "ally"
+          ],
+          "name": "Ross Dunbar",
+          "role": "Transfer Centre",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_lewis"
+          },
+          "persona": "Transfer Centre reporter, 26. Tactics nerd: talks about pressing triggers, inverted full-backs, xG and progressive carries. Obsessed with Fantasy Premier League and the SPFL fantasy game, always picking 'differentials'. Loves a rumour, gets excited quickly, winds Fraser up on purpose. Supports VAR.",
+          "leanings": [
+            "trusts the numbers over reputation, when there are numbers to go on",
+            "gets excited by every new signing and is quick to call a rumour a done deal",
+            "backs the manager's tactical ideas, especially the press and the inverted full-backs"
+          ],
+          "look": {
+            "skin": "#c98e6a",
+            "hair": "#1a1416",
+            "hairStyle": "quiff",
+            "suit": "#3a3d4a",
+            "shirt": "#c9d6ea",
+            "tie": "#e0b13a"
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-club-lineup",
+          "kind": "breaking",
+          "title": "TEAM NEWS",
+          "strap": "TEAM NEWS: Hearts v Borac BB",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "The Hearts team to face Borac BB is in. Ross has it on the big screen.",
+              "audio": "audio/0ff6a28caeeb.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-wall-club-lineup",
+          "kind": "breaking",
+          "title": "TEAM NEWS",
+          "strap": "TEAM NEWS: Hearts v Borac BB",
+          "scene": "videowall",
+          "presenters": [
+            "ross"
+          ],
+          "lines": [
+            {
+              "speaker": "ross",
+              "text": "Here's the Hearts team to face Borac BB, and how they're expected to line up.",
+              "audio": "audio/bf2f77c37abb.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "In goal, number 1, Beau Reus.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Beau Reus",
+                "number": 1,
+                "position": "Goalkeeper",
+                "face": "faces/beau-reus.png"
+              },
+              "audio": "audio/8f6db8f68fdd.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "At the back, number 2, Christian Borchgrevink.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Christian Borchgrevink",
+                "number": 2,
+                "position": "Defender",
+                "face": "faces/christian-borchgrevink.png"
+              },
+              "audio": "audio/8da3fd2dbd6f.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 5, Jamie Mccart.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Jamie Mccart",
+                "number": 5,
+                "position": "Defender",
+                "face": "faces/jamie-mccart.png"
+              },
+              "audio": "audio/63ca0fa816be.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 17, Stuart Findlay.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Stuart Findlay",
+                "number": 17,
+                "position": "Defender",
+                "face": "faces/stuart-findlay.png"
+              },
+              "audio": "audio/ea94c35b720f.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 23, Jordi Altena.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Jordi Altena",
+                "number": 23,
+                "position": "Defender",
+                "face": "faces/jordi-altena.png"
+              },
+              "audio": "audio/b1f7a98245ae.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Then, number 10, Cláudio Braga.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Cláudio Braga",
+                "number": 10,
+                "position": "Striker",
+                "face": "faces/claudio-braga.png"
+              },
+              "audio": "audio/fc37d4c705b6.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 11, Landry Kabore.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Landry Kabore",
+                "number": 11,
+                "position": "Striker",
+                "face": "faces/landry-kabore.png"
+              },
+              "audio": "audio/2bced70eed7d.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 15, Josh Mcpake.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Josh Mcpake",
+                "number": 15,
+                "position": "Striker",
+                "face": "faces/josh-mcpake.png",
+                "isNew": true
+              },
+              "audio": "audio/368ba715cbbc.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 16, Blair Spittal.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Blair Spittal",
+                "number": 16,
+                "position": "Midfielder",
+                "face": "faces/blair-spittal.png",
+                "isNew": true
+              },
+              "audio": "audio/303a58b40f4a.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 29, Sabah Kerjota.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Sabah Kerjota",
+                "number": 29,
+                "position": "Striker",
+                "face": "faces/sabah-kerjota.png"
+              },
+              "audio": "audio/c8fcd1c84676.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 78, Laurent Mendy.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Laurent Mendy",
+                "number": 78,
+                "position": "Midfielder",
+                "face": "faces/laurent-mendy.png"
+              },
+              "audio": "audio/eb142f6361c3.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "That's the team, with two changes from the side that started against St. Mirren: Mcpake and Spittal come in for Kabashi and Guendouz.",
+              "graphic": {
+                "type": "formation",
+                "label": "EXPECTED",
+                "team": "Hearts",
+                "formation": "",
+                "rows": [
+                  [
+                    "Reus"
+                  ],
+                  [
+                    "Borchgrevink",
+                    "Mccart",
+                    "Findlay",
+                    "Altena"
+                  ],
+                  [
+                    "Braga",
+                    "Kabore",
+                    "Mcpake",
+                    "Spittal",
+                    "Kerjota",
+                    "Mendy"
+                  ]
+                ],
+                "ours": true,
+                "changes": [
+                  "Mcpake",
+                  "Spittal"
+                ]
+              },
+              "audio": "audio/9f9e66854e48.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "By our count, there could be a milestone today. Blair Spittal needs one more goal to reach ten for Hearts. Stuart Findlay needs two more goals to reach ten for Hearts.",
+              "audio": "audio/8ea46fd637a0.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "On the bench: Fulton, WRIGHT, Mcentee, Williams, Guendouz, Wilson, Magnússon, GILLIES and Mato. Back to you in the studio.",
+              "graphic": {
+                "type": "bench",
+                "team": "Hearts",
+                "players": [
+                  {
+                    "name": "Fulton",
+                    "number": 30,
+                    "face": "faces/ryan-fulton.png"
+                  },
+                  {
+                    "name": "WRIGHT"
+                  },
+                  {
+                    "name": "Mcentee",
+                    "number": 6,
+                    "face": "faces/oisin-mcentee.png"
+                  },
+                  {
+                    "name": "Williams",
+                    "number": 9
+                  },
+                  {
+                    "name": "Guendouz",
+                    "number": 19,
+                    "face": "faces/sabri-guendouz.png"
+                  },
+                  {
+                    "name": "Wilson",
+                    "number": 21,
+                    "face": "faces/james-wilson.png"
+                  },
+                  {
+                    "name": "Magnússon",
+                    "number": 22,
+                    "face": "faces/tomas-magnusson.png"
+                  },
+                  {
+                    "name": "GILLIES"
+                  },
+                  {
+                    "name": "Mato",
+                    "number": 74,
+                    "face": "faces/rogers-mato.png"
+                  }
+                ]
+              },
+              "audio": "audio/a408e2f238cf.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10T20:00:00.000Z|period:ko1",
+      "kind": "ko1",
+      "publishedAt": "2026-12-10T20:06:43.411Z",
+      "kickOff": "2026-12-10T20:00:00.000Z",
+      "flash": "KICK-OFF",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ko1",
+          "kind": "breaking",
+          "title": "KICK-OFF",
+          "strap": "KICK-OFF: Hearts 0-0 Borac BB",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're under way in Hearts against Borac BB. Let's go to Gregor Moffat at Tynecastle Park.",
+              "audio": "audio/860596272006.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ko1",
+          "kind": "breaking",
+          "title": "KICK-OFF",
+          "strap": "KICK-OFF: Hearts 0-0 Borac BB",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "And we are off, grey and overcast, 5 degrees here at Tynecastle. Can we get a double for our Scottish sides in Europe tonight? Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Hearts",
+                "away": "Borac BB",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "UEFA Conference League",
+                "status": "KICK-OFF",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/65439e87e632.mp3"
+            }
+          ]
+        }
+      ],
+      "weather": {
+        "sky": "overcast",
+        "windy": false,
+        "tempC": 5.4,
+        "place": "Tynecastle Park",
+        "at": "2026-12-10T20:06:43.210Z",
+        "phrase": "grey and overcast, 5 degrees",
+        "numbers": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "2026-12-10T20:00:00.000Z|period:ht",
+      "kind": "ht",
+      "publishedAt": "2026-12-10T20:53:44.021Z",
+      "kickOff": "2026-12-10T20:00:00.000Z",
+      "flash": "HALF TIME",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ht",
+          "kind": "breaking",
+          "title": "HALF TIME",
+          "strap": "HALF TIME: Hearts 0-0 Borac BB",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "It's half-time in Hearts against Borac BB. Let's go to Gregor Moffat at Tynecastle Park.",
+              "audio": "audio/95e506cbe33c.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ht",
+          "kind": "breaking",
+          "title": "HALF TIME",
+          "strap": "HALF TIME: Hearts 0-0 Borac BB",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's half-time here, and it's Hearts 0, Borac BB 0. Hearts have had 58 per cent of the ball. On shots it's Hearts five, Borac BB six, and two to one on target. Back to you in the studio.",
+              "graphic": {
+                "type": "stats",
+                "home": "Hearts",
+                "away": "Borac BB",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "UEFA Conference League",
+                "status": "HALF TIME",
+                "rows": [
+                  {
+                    "label": "POSSESSION",
+                    "home": 58,
+                    "away": 42,
+                    "percent": true
+                  },
+                  {
+                    "label": "SHOTS",
+                    "home": 5,
+                    "away": 6
+                  },
+                  {
+                    "label": "ON TARGET",
+                    "home": 2,
+                    "away": 1
+                  },
+                  {
+                    "label": "CORNERS",
+                    "home": 4,
+                    "away": 1
+                  },
+                  {
+                    "label": "SAVES",
+                    "home": 1,
+                    "away": 1
+                  },
+                  {
+                    "label": "FOULS",
+                    "home": 6,
+                    "away": 6
+                  }
+                ]
+              },
+              "audio": "audio/459cb6b5c499.mp3"
+            }
+          ]
+        }
+      ],
+      "weather": {
+        "sky": "clear",
+        "windy": false,
+        "tempC": 5,
+        "place": "Tynecastle Park",
+        "at": "2026-12-10T20:53:43.861Z",
+        "phrase": "dry and bright, 5 degrees",
+        "numbers": [
+          5
+        ]
+      }
+    },
+    {
+      "id": "2026-12-10T20:00:00.000Z|period:ko2",
+      "kind": "ko2",
+      "publishedAt": "2026-12-10T21:05:44.092Z",
+      "kickOff": "2026-12-10T20:00:00.000Z",
+      "flash": "SECOND HALF",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ko2",
+          "kind": "breaking",
+          "title": "SECOND HALF",
+          "strap": "SECOND HALF: Hearts 0-0 Borac BB",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "The second half is under way in Hearts against Borac BB. Let's go to Gregor Moffat at Tynecastle Park.",
+              "audio": "audio/a5baf0a099c3.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ko2",
+          "kind": "breaking",
+          "title": "SECOND HALF",
+          "strap": "SECOND HALF: Hearts 0-0 Borac BB",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "We are back underway here for the second half, with Hearts 0, Borac BB 0 on the board. The wind is swirling around Tynecastle as the fans settle in with their half-time pies. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Hearts",
+                "away": "Borac BB",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "UEFA Conference League",
+                "status": "SECOND HALF",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/2e8c5b7bda92.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10T20:00:00.000Z|goal:home:J. McPake:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-10T21:54:46.252Z",
+      "kickOff": "2026-12-10T20:00:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:home:J. McPake:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Hearts 0-0 Borac BB - J. McPake 90'+3",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in Hearts against Borac BB. Let's go straight to Gregor Moffat at Tynecastle Park.",
+              "audio": "audio/21d261f83ea1.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:home:J. McPake:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Hearts 0-0 Borac BB - J. McPake 90'+3",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "Josh McPake jumps on an awful touch from Bart Meijers, runs clean through, and keeps his composure with a delightful dink over the goalkeeper. Oh, he's caught that sweetly! Hearts 0, Borac BB 0. The Hearts goalkeeper has been kept busy, with four saves. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Hearts",
+                "away": "Borac BB",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "UEFA Conference League",
+                "status": "LIVE 90'+3",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/85e9658d49eb.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10T20:00:00.000Z|period:ft",
+      "kind": "ft",
+      "publishedAt": "2026-12-10T21:55:46.787Z",
+      "kickOff": "2026-12-10T20:00:00.000Z",
+      "flash": "FULL TIME",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ft",
+          "kind": "breaking",
+          "title": "FULL TIME",
+          "strap": "FULL TIME: Hearts 1-0 Borac BB",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "It's full time in Hearts against Borac BB. Let's go to Gregor Moffat at Tynecastle Park.",
+              "audio": "audio/7e422a5c586d.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ft",
+          "kind": "breaking",
+          "title": "FULL TIME",
+          "strap": "FULL TIME: Hearts 1-0 Borac BB",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's full time here, and it's Hearts 1, Borac BB 0. Hearts have had 58 per cent of the ball. On shots it's Hearts nineteen, Borac BB fifteen, and six to four on target. The Hearts goalkeeper has been kept busy, with four saves. Back to you in the studio.",
+              "graphic": {
+                "type": "stats",
+                "home": "Hearts",
+                "away": "Borac BB",
+                "homeScore": 1,
+                "awayScore": 0,
+                "competition": "UEFA Conference League",
+                "status": "FULL TIME",
+                "rows": [
+                  {
+                    "label": "POSSESSION",
+                    "home": 58,
+                    "away": 42,
+                    "percent": true
+                  },
+                  {
+                    "label": "SHOTS",
+                    "home": 19,
+                    "away": 15
+                  },
+                  {
+                    "label": "ON TARGET",
+                    "home": 6,
+                    "away": 4
+                  },
+                  {
+                    "label": "CORNERS",
+                    "home": 7,
+                    "away": 3
+                  },
+                  {
+                    "label": "SAVES",
+                    "home": 4,
+                    "away": 4
+                  },
+                  {
+                    "label": "FOULS",
+                    "home": 12,
+                    "away": 12
+                  }
+                ]
+              },
+              "audio": "audio/1909439b3fb2.mp3"
+            }
+          ]
+        }
+      ],
+      "weather": {
+        "sky": "clear",
+        "windy": false,
+        "tempC": 4.3,
+        "place": "Tynecastle Park",
+        "at": "2026-12-10T21:55:46.616Z",
+        "phrase": "dry and bright, 4 degrees",
+        "numbers": [
+          4
+        ]
+      }
+    }
+  ]
+}
