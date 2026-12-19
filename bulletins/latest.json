@@ -1,0 +1,1413 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-19T17:00:55.038Z",
+  "generatedBy": "Gemini (gemini-flash-lite-latest), checked by Gemini (gemini-flash-lite-latest)",
+  "channel": {
+    "name": "HEARTS NEWS 24",
+    "club": "Heart of Midlothian",
+    "colours": {
+      "primary": "#6d1a2a",
+      "secondary": "#f2efe6",
+      "accent": "#e0b13a"
+    }
+  },
+  "presenters": [
+    {
+      "id": "isla",
+      "name": "Isla Brodie",
+      "role": "Presenter",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_emma"
+      },
+      "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+      "look": {
+        "build": "female",
+        "skin": "#e8b796",
+        "hair": "#8a4b2a",
+        "hairStyle": "bob",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "fraser",
+      "name": "Fraser Lennox",
+      "role": "Presenter",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_george"
+      },
+      "persona": "Co-anchor and resident old-timer, 61. Came through the Hearts youth ranks in the 1980s but never made the first team, and has watched from the Wheatfield Stand ever since. Old school: hates VAR with a passion, distrusts xG and 'laptop football', rates grit, wingers who beat their man, and centre-halves who head it. Nostalgic about the Jim Jefferies era and the 1998 Scottish Cup. Gruff but warm, prone to 'in my day'. Reads the news straight; his opinions come out in discussion.",
+      "leanings": [
+        "always backs the academy players and anyone who came through the ranks",
+        "sceptical of the manager's in-game changes and late substitutions",
+        "rates a centre-half who heads it over one who plays it out from the back",
+        "VAR is ruining the game"
+      ],
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#b9b4ad",
+        "hairStyle": "bald",
+        "glasses": true,
+        "suit": "#26262e",
+        "shirt": "#f2efe6",
+        "tie": "#6d1a2a"
+      }
+    },
+    {
+      "id": "ross",
+      "formerIds": [
+        "ally"
+      ],
+      "name": "Ross Dunbar",
+      "role": "Transfer Centre",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_lewis"
+      },
+      "persona": "Transfer Centre reporter, 26. Tactics nerd: talks about pressing triggers, inverted full-backs, xG and progressive carries. Obsessed with Fantasy Premier League and the SPFL fantasy game, always picking 'differentials'. Loves a rumour, gets excited quickly, winds Fraser up on purpose. Supports VAR.",
+      "leanings": [
+        "trusts the numbers over reputation, when there are numbers to go on",
+        "gets excited by every new signing and is quick to call a rumour a done deal",
+        "backs the manager's tactical ideas, especially the press and the inverted full-backs"
+      ],
+      "look": {
+        "skin": "#c98e6a",
+        "hair": "#1a1416",
+        "hairStyle": "quiff",
+        "suit": "#3a3d4a",
+        "shirt": "#c9d6ea",
+        "tie": "#e0b13a"
+      }
+    },
+    {
+      "id": "kirsty",
+      "name": "Kirsty Reid",
+      "role": "Match Analyst",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_isabella"
+      },
+      "persona": "Match analyst, 34, former Hearts Women midfielder. Straight-talking and evidence-led, explains the game clearly without jargon. Champions the women's team, and is the voice of reason between Fraser and Ross.",
+      "leanings": [
+        "evidence first: won't judge a player on one game",
+        "cautious about rushing players back from injury",
+        "always makes the case for Hearts Women getting more attention"
+      ],
+      "look": {
+        "build": "female",
+        "skin": "#8d5a3b",
+        "hair": "#2a1a14",
+        "hairStyle": "long",
+        "glasses": true,
+        "suit": "#6d1a2a",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "gregor",
+      "name": "Gregor Moffat",
+      "role": "At the ground",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_daniel",
+        "speed": 1.1
+      },
+      "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+      "look": {
+        "skin": "#e6ad8c",
+        "hair": "#a39d94",
+        "hairStyle": "short",
+        "suit": "#3c5068",
+        "shirt": "#c9d6ea",
+        "tie": "#26262e",
+        "coat": true,
+        "scarf": "#6d1a2a",
+        "headset": true
+      }
+    },
+    {
+      "id": "vo-lily",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_lily"
+      },
+      "look": {
+        "skin": "#e8b796",
+        "hair": "#8a4b2a",
+        "hairStyle": "long",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-alice",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_alice"
+      },
+      "look": {
+        "skin": "#e8b796",
+        "hair": "#2a1a14",
+        "hairStyle": "bob",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-daniel",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_daniel"
+      },
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#3a2a20",
+        "hairStyle": "short",
+        "suit": "#26262e",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-fable",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_fable"
+      },
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#3a2a20",
+        "hairStyle": "short",
+        "suit": "#26262e",
+        "shirt": "#f2efe6"
+      }
+    }
+  ],
+  "ticker": [
+    "Former Hearts winger lifts lid on Celtic Park title heartbreak and bizarre ball boy encounter - Yahoo Sports",
+    "Rangers squad put arm around Dan Neil as two contenders emerge to take his place vs Hearts - Daily Record",
+    "December 20, 2026: Rangers vs Heart of Midlothian Soccer Prediction Market - Robinhood",
+    "Rangers v Hearts injury news: Nine players out, three doubtful, one banned and one man back for Ibrox - Edinburgh Evening News",
+    "Hearts smash Celtic and Rangers 18-year Euro hoodoo as coefficient surges amid mega Conference League payday - Daily Record",
+    "I see danger all around Celtic while they tread water and relying on Rangers wetting the bed is risky – Chris Sutton - Daily Record",
+    "'We don't want intervention here' - Willie Collum stands by Nick Walsh over Luke McCowan vs Hearts penalty incident - The Scottish Sun",
+    "Wouter Vrancken makes Rangers freshness confession as Hearts vibes on point for Ibrox - Daily Record",
+    "Next: Rangers v Hearts - Sunday"
+  ],
+  "segments": [
+    {
+      "id": "headlines",
+      "kind": "headlines",
+      "title": "The Headlines",
+      "strap": "Rangers v Hearts injury news: Nine players out, three doubtful, one…",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Good afternoon and welcome to Hearts News 24. We are live on Saturday afternoon with all the build up as Hearts prepare for their massive Scottish Premiership clash against league leaders Rangers at Ibrox tomorrow.",
+          "link": "welcome",
+          "audio": "audio/3c82d0cd1b88.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "The Edinburgh Evening News reports on the extensive injury list as Wouter Vrancken's squad prepares to travel to Ibrox. A total of nine players are out, three remain doubtful, one is banned and one man is back for the weekend showdown.",
+          "graphic": {
+            "type": "headline",
+            "title": "Rangers v Hearts injury news: Nine players out, three doubtful, one banned and one man back for Ibrox",
+            "source": "Edinburgh Evening News",
+            "icon": "medical",
+            "face": "faces/wouter-vrancken.png"
+          },
+          "audio": "audio/4914c81b694f.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Wouter Vrancken has addressed his team's hectic schedule compared to their opponents. The Daily Record notes that while Hearts have been managing European commitments, Derek McInnes's Rangers have enjoyed free midweeks since August.",
+          "graphic": {
+            "type": "headline",
+            "title": "Wouter Vrancken makes Rangers freshness confession as Hearts vibes on point for Ibrox",
+            "source": "Daily Record",
+            "icon": "mic",
+            "face": "faces/wouter-vrancken.png"
+          },
+          "audio": "audio/b71dcf9cc95e.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Hearts are riding high after securing a historic Conference League playoff spot by defeating Pafos two to zero. The Daily Record highlights that this European success has given the club a major coefficient boost and a lucrative financial payday.",
+          "graphic": {
+            "type": "frontpage",
+            "outlet": "daily-record",
+            "paper": "Daily Record",
+            "headline": "Hearts smash Celtic and Rangers 18-year Euro hoodoo as coefficient surges amid mega Conference League payday"
+          },
+          "audio": "audio/566a6c9344ec.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Still to come, Kirsty has the latest on the opposition and match build-up, and Ross will be looking ahead to the transfer window.",
+          "link": "comingUp",
+          "audio": "audio/4123069afffd.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-l51",
+      "kind": "story",
+      "title": "Blair Spittal injury",
+      "strap": "Blair Spittal injury",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "kirsty"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Let's take a closer look at one of today's main stories. Blair Spittal injury.",
+          "graphic": {
+            "type": "headline",
+            "title": "Blair Spittal injury",
+            "source": "Daily Record",
+            "icon": "medical",
+            "face": "faces/blair-spittal.png"
+          },
+          "audio": "audio/2bf54a69c060.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Blair Spittal is back in training and has rejoined the squad after a long absence. That's being reported by Daily Record and Hearts Standard.",
+          "audio": "audio/8db963bf4ec3.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Let's check the wider picture across the Scottish Premiership and Europe.",
+          "link": "handover",
+          "audio": "audio/0be68a6dd742.mp3"
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "kind": "match",
+      "title": "Match Centre",
+      "strap": "Rangers v Hearts - Sunday",
+      "scene": "touchscreen",
+      "presenters": [
+        "kirsty"
+      ],
+      "lines": [
+        {
+          "speaker": "kirsty",
+          "text": "Hearts won two-zero away to Pafos in the UEFA Conference League two days ago.",
+          "graphic": {
+            "type": "result",
+            "home": "Pafos",
+            "away": "Hearts",
+            "homeScore": 0,
+            "awayScore": 2,
+            "competition": "UEFA Conference League",
+            "status": "FULL TIME",
+            "homeScorers": [],
+            "awayScorers": [
+              "Cláudio Braga 7'",
+              "Mato 86'"
+            ]
+          },
+          "audio": "audio/47f6d519831b.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Sabah Kerjota is one short of fifty Hearts appearances, while Blair Spittal and Elton Kabangu are each one goal away from ten for the club.",
+          "audio": "audio/1b4cfcc57652.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Hearts are third in the Scottish Premiership with thirty-five points, five points behind second-placed Celtic.",
+          "graphic": {
+            "type": "table",
+            "title": "League Table",
+            "highlight": "Hearts",
+            "rows": [
+              {
+                "pos": 1,
+                "team": "Rangers",
+                "played": 17,
+                "gd": 19,
+                "pts": 42
+              },
+              {
+                "pos": 2,
+                "team": "Celtic",
+                "played": 17,
+                "gd": 25,
+                "pts": 40
+              },
+              {
+                "pos": 3,
+                "team": "Hearts",
+                "played": 17,
+                "gd": 25,
+                "pts": 35
+              },
+              {
+                "pos": 4,
+                "team": "Falkirk",
+                "played": 19,
+                "gd": 3,
+                "pts": 26
+              },
+              {
+                "pos": 5,
+                "team": "Dundee Utd",
+                "played": 18,
+                "gd": -5,
+                "pts": 24
+              },
+              {
+                "pos": 6,
+                "team": "St. Mirren",
+                "played": 19,
+                "gd": -14,
+                "pts": 23
+              },
+              {
+                "pos": 7,
+                "team": "Hibernian",
+                "played": 18,
+                "gd": -6,
+                "pts": 20
+              },
+              {
+                "pos": 8,
+                "team": "Motherwell",
+                "played": 19,
+                "gd": -7,
+                "pts": 20
+              },
+              {
+                "pos": 9,
+                "team": "St. Johnstone",
+                "played": 18,
+                "gd": -8,
+                "pts": 20
+              },
+              {
+                "pos": 10,
+                "team": "Dundee",
+                "played": 19,
+                "gd": -12,
+                "pts": 20
+              },
+              {
+                "pos": 11,
+                "team": "Kilmarnock",
+                "played": 19,
+                "gd": -13,
+                "pts": 19
+              },
+              {
+                "pos": 12,
+                "team": "Aberdeen",
+                "played": 18,
+                "gd": -7,
+                "pts": 18
+              }
+            ]
+          },
+          "audio": "audio/78d083834110.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Rangers play against Hearts in the Scottish Premiership tomorrow at two-thirty post meridian.",
+          "graphic": {
+            "type": "fixtures",
+            "title": "Next Match",
+            "fixtures": [
+              {
+                "date": "2026-12-20T14:30:00.000Z",
+                "home": "Rangers",
+                "away": "Hearts",
+                "competition": "Scottish Premiership"
+              }
+            ]
+          },
+          "audio": "audio/57842e853927.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Hearts will be without four players through injury. Harry Milne, Craig Halkett and Stephen Kingsley are confirmed out, while Calvin Miller is reported to be out.",
+          "audio": "audio/c01263384163.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Kirsty is staying right here to take a closer look at how Rangers are shaping up for this weekend.",
+          "link": "handover",
+          "audio": "audio/53520ed8fa5d.mp3"
+        }
+      ]
+    },
+    {
+      "id": "opponent",
+      "kind": "opponent",
+      "title": "Focus on Rangers",
+      "strap": "Rangers v Hearts: the opposition",
+      "scene": "touchscreen",
+      "presenters": [
+        "kirsty"
+      ],
+      "lines": [
+        {
+          "speaker": "kirsty",
+          "text": "Rangers come into this match in strong form with three successive wins across all competitions.",
+          "graphic": {
+            "type": "form",
+            "team": "Rangers",
+            "results": [
+              {
+                "against": "Hibernian",
+                "score": "3-1",
+                "outcome": "W",
+                "venue": "A"
+              },
+              {
+                "against": "Hibernian",
+                "score": "2-1",
+                "outcome": "W",
+                "venue": "A"
+              },
+              {
+                "against": "Dundee Utd",
+                "score": "3-0",
+                "outcome": "W",
+                "venue": "H"
+              }
+            ]
+          },
+          "audio": "audio/d2fd38e86306.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Rangers lined up in a four-two-three-one formation in their last match, featuring Pandur in goal and Naderi leading the attack.",
+          "graphic": {
+            "type": "formation",
+            "label": "LAST XI",
+            "team": "Rangers",
+            "formation": "4-2-3-1",
+            "rows": [
+              [
+                "Pandur"
+              ],
+              [
+                "Makhanya",
+                "Fernandez",
+                "Rommens",
+                "Penrice"
+              ],
+              [
+                "Neil",
+                "Raskin"
+              ],
+              [
+                "Bouanani",
+                "Kim Min-Su",
+                "Gassama"
+              ],
+              [
+                "Naderi"
+              ]
+            ],
+            "ours": false
+          },
+          "audio": "audio/56312e148341.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "In their last match, Hearts lined up in a four-four-one-one formation with Reus in goal, and Cláudio Braga supporting Kaboré.",
+          "graphic": {
+            "type": "formation",
+            "label": "LAST XI",
+            "team": "Hearts",
+            "formation": "4-4-1-1",
+            "rows": [
+              [
+                "Reus"
+              ],
+              [
+                "Altena",
+                "McCart",
+                "Findlay",
+                "Borchgrevink"
+              ],
+              [
+                "Kerjota",
+                "Magnússon",
+                "Mendy",
+                "McPake"
+              ],
+              [
+                "Cláudio Braga"
+              ],
+              [
+                "Kaboré"
+              ]
+            ],
+            "ours": true
+          },
+          "audio": "audio/2437dd673392.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Fraser and Ross are standing by at the desk to debate whether Hearts can take three points at Ibrox.",
+          "link": "handover",
+          "audio": "audio/a97140ebaff9.mp3"
+        }
+      ]
+    },
+    {
+      "id": "debate",
+      "kind": "debate",
+      "title": "Can Hearts win at Ibrox?",
+      "strap": "Can Hearts win at Ibrox?",
+      "scene": "desk",
+      "presenters": [
+        "fraser",
+        "ross"
+      ],
+      "lines": [
+        {
+          "speaker": "fraser",
+          "text": "In my day we didn't rely on laptop tactics, and our hectic European schedule leaves us vulnerable against a fresh Rangers side.",
+          "audio": "audio/b12ded0aac9d.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "Vrancken's high-risk pressing approach has fully justified the European progression, and the data shows we can outrun them.",
+          "audio": "audio/f16c434c1904.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Data won't stop Derek McInnes's fresh squad from running us into the ground after all those miles.",
+          "audio": "audio/13e4dc390861.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "My prediction record speaks for itself, and I say we take all three points with a one-two win.",
+          "graphic": {
+            "type": "predictions",
+            "fixture": "Rangers v Hearts",
+            "picks": [
+              {
+                "name": "Ross",
+                "pick": "1-2",
+                "record": "8 right (2 exact) from 14"
+              },
+              {
+                "name": "Fraser",
+                "pick": "2-0",
+                "record": "7 right (1 exact) from 14"
+              }
+            ]
+          },
+          "audio": "audio/f9a4328db754.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "You and your numbers. I'm calling a two-zero defeat for us tomorrow.",
+          "graphic": {
+            "type": "predictions",
+            "fixture": "Rangers v Hearts",
+            "picks": [
+              {
+                "name": "Ross",
+                "pick": "1-2",
+                "record": "8 right (2 exact) from 14"
+              },
+              {
+                "name": "Fraser",
+                "pick": "2-0",
+                "record": "7 right (1 exact) from 14"
+              }
+            ]
+          },
+          "audio": "audio/40e1bac6093d.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "We'll take a short break now. Stay with us.",
+          "audio": "audio/fb7b5591f16b.mp3"
+        }
+      ]
+    },
+    {
+      "id": "adverts-1",
+      "kind": "adverts",
+      "title": "Back after the break",
+      "strap": "",
+      "scene": "advert",
+      "presenters": [],
+      "lines": [
+        {
+          "speaker": "vo-lily",
+          "text": "Fancy a day out in Gorgie that doesn't involve a forty-minute queue for a pie?",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-0.png"
+          },
+          "audio": "audio/d9cbb1c00301.mp3"
+        },
+        {
+          "speaker": "vo-lily",
+          "text": "Come and meet the pigs, the goats and the rest of the gang at Gorgie Farm, a proper community farm right here in the city.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-1.png"
+          },
+          "audio": "audio/60081b798db6.mp3"
+        },
+        {
+          "speaker": "vo-lily",
+          "text": "Gorgie Farm. The only kids in Gorgie who are happy on a Monday.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-0.png"
+          },
+          "audio": "audio/6e0a309a65e2.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Ninety minutes of shouting at the referee builds up an appetite.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-0.png"
+          },
+          "audio": "audio/4a6f35de793d.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Whether it's a fish supper after the final whistle or a chippy on a cold Tuesday night, Gorgie Fish Bar has got you covered.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-1.png"
+          },
+          "audio": "audio/dbd330f5a1cf.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Salt and sauce? Of course. This is Edinburgh.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-1.png"
+          },
+          "audio": "audio/97bba4694c68.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Gorgie Fish Bar. Battered, never beaten.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-0.png"
+          },
+          "audio": "audio/89f1ec84edc6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "transfers",
+      "kind": "transfers",
+      "title": "Transfer Centre",
+      "strap": "Transfer window opens in 13 days",
+      "scene": "transfer",
+      "presenters": [
+        "ross"
+      ],
+      "lines": [
+        {
+          "speaker": "ross",
+          "text": "Welcome back to Hearts News 24.",
+          "audio": "audio/5e0d9d41ff27.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "Welcome back to the Transfer Centre. The winter window is currently closed and reopens in thirteen days, but the rumour mill never sleeps.",
+          "graphic": {
+            "type": "headline",
+            "title": "Transfer window opens in 13 days",
+            "icon": "contract"
+          },
+          "audio": "audio/318fe568d7f5.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "That is all from the rumour mill for now, and over to Fraser for a look back into the Hearts history books.",
+          "link": "handover",
+          "audio": "audio/2c61b628465b.mp3"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "kind": "history",
+      "title": "19th December",
+      "strap": "On this day in Hearts history - stats from London Hearts",
+      "scene": "museum",
+      "presenters": [
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "fraser",
+          "text": "Time for On This Day, our look back through the Hearts history books, and it's the 19th of December.",
+          "audio": "audio/c8e74341183e.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Happy birthday to Blair Spittal, who turns 31 today. He's played 91 games for Hearts since twenty twenty-four, with 9 goals.",
+          "graphic": {
+            "type": "birthdays",
+            "title": "Born on this day",
+            "rows": [
+              {
+                "name": "Blair Spittal",
+                "years": "2024-",
+                "apps": 91,
+                "goals": 9,
+                "star": true
+              },
+              {
+                "name": "Jorge Grant",
+                "years": "2022-25",
+                "apps": 113,
+                "goals": 10,
+                "star": false
+              },
+              {
+                "name": "Willie Johnston",
+                "years": "1982-85",
+                "apps": 80,
+                "goals": 11,
+                "star": false
+              },
+              {
+                "name": "Marc Leonard",
+                "years": "2026",
+                "apps": 13,
+                "goals": 1,
+                "star": false
+              },
+              {
+                "name": "Martin Moran",
+                "years": "1904-05",
+                "apps": 26,
+                "goals": 1,
+                "star": false
+              },
+              {
+                "name": "Jim Fotheringham",
+                "years": "1959",
+                "apps": 0,
+                "goals": 0,
+                "star": false
+              }
+            ]
+          },
+          "audio": "audio/c13a1f7f3839.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Also born on this day: Jorge Grant, Willie Johnston, Marc Leonard, Martin Moran and Jim Fotheringham.",
+          "graphic": {
+            "type": "birthdays",
+            "title": "Born on this day",
+            "rows": [
+              {
+                "name": "Blair Spittal",
+                "years": "2024-",
+                "apps": 91,
+                "goals": 9,
+                "star": true
+              },
+              {
+                "name": "Jorge Grant",
+                "years": "2022-25",
+                "apps": 113,
+                "goals": 10,
+                "star": false
+              },
+              {
+                "name": "Willie Johnston",
+                "years": "1982-85",
+                "apps": 80,
+                "goals": 11,
+                "star": false
+              },
+              {
+                "name": "Marc Leonard",
+                "years": "2026",
+                "apps": 13,
+                "goals": 1,
+                "star": false
+              },
+              {
+                "name": "Martin Moran",
+                "years": "1904-05",
+                "apps": 26,
+                "goals": 1,
+                "star": false
+              },
+              {
+                "name": "Jim Fotheringham",
+                "years": "1959",
+                "apps": 0,
+                "goals": 0,
+                "star": false
+              }
+            ]
+          },
+          "audio": "audio/77a9e3e2b429.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "And on this day in nineteen ninety-two, Hearts beat Celtic one-nil in the league, at Tynecastle in front of 13,554. Ian Ferguson got the goal.",
+          "graphic": {
+            "type": "result",
+            "home": "Hearts",
+            "away": "Celtic",
+            "homeScore": 1,
+            "awayScore": 0,
+            "competition": "Premier",
+            "status": "19 DEC 1992",
+            "homeScorers": [
+              "Ferguson 1'"
+            ],
+            "awayScorers": []
+          },
+          "audio": "audio/9990a28097bf.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "On this date in nineteen thirty-one, Hearts beat Dundee United five-nil.",
+          "graphic": {
+            "type": "result",
+            "home": "Hearts",
+            "away": "Dundee United",
+            "homeScore": 5,
+            "awayScore": 0,
+            "competition": "Division A",
+            "status": "19 DEC 1931",
+            "homeScorers": [
+              "Murray 42'",
+              "Johnstone 47'",
+              "Jnr 55'",
+              "Smith 66'",
+              "White 74'"
+            ],
+            "awayScorers": []
+          },
+          "audio": "audio/67b6c5f54500.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "And in nineteen thirty-six, Hearts beat Arbroath four-one.",
+          "graphic": {
+            "type": "result",
+            "home": "Hearts",
+            "away": "Arbroath",
+            "homeScore": 4,
+            "awayScore": 1,
+            "competition": "Division A",
+            "status": "19 DEC 1936",
+            "homeScorers": [
+              "Black 2' 4'",
+              "Walsh 22'",
+              "Robson"
+            ],
+            "awayScorers": [
+              "Cowan 60'"
+            ]
+          },
+          "audio": "audio/d3be8d004dcc.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Time for a quick break. Don't go anywhere.",
+          "audio": "audio/c2a4528c4f83.mp3"
+        }
+      ]
+    },
+    {
+      "id": "adverts-2",
+      "kind": "adverts",
+      "title": "Back after the break",
+      "strap": "",
+      "scene": "advert",
+      "presenters": [],
+      "lines": [
+        {
+          "speaker": "vo-alice",
+          "text": "From the Wheatfield to the Roseburn, look the part on matchday.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/5794e725d5ef.mp3"
+        },
+        {
+          "speaker": "vo-alice",
+          "text": "Shirts, scarves, hats and gifts for every Jambo, young and old. Find them at the Hearts Club Store at Tynecastle Park, or online any time.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/a16a662cd46b.mp3"
+        },
+        {
+          "speaker": "vo-alice",
+          "text": "The Hearts Club Store. Wear your heart on your sleeve.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/40edbf8660ce.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "Between two cemeteries on Angle Park Terrace, there's a pub that's been pouring pints since Victorian times.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-0.png"
+          },
+          "audio": "audio/877e22afb2f9.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "The sign says the Athletic Arms. But nobody in Gorgie calls it that. It's the Diggers, after the gravediggers who used to stop in for one after a shift.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-0.png"
+          },
+          "audio": "audio/2d0d8bc78c3e.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "The Diggers. Dead good pints.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-1.png"
+          },
+          "audio": "audio/f3aba3cd2cd6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "fans",
+      "kind": "fans",
+      "title": "Fan Zone",
+      "strap": "What the supporters are saying",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Welcome back to Hearts News 24.",
+          "audio": "audio/4d3404cb226c.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "The fan base is absolutely buzzing after sealing that historic European progression, though everyone knows Sunday at Ibrox is the ultimate test of our squad's resilience.",
+          "graphic": {
+            "type": "sentiment",
+            "score": 0.9,
+            "topics": [
+              "European euphoria",
+              "Rangers clash",
+              "Squad depth",
+              "Vrancken future"
+            ]
+          },
+          "audio": "audio/fb6f39693840.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "The mood out there in the stands is sky high after that win in Cyprus, but the chat on the forums has quickly turned to tomorrow at Ibrox.",
+          "graphic": {
+            "type": "headline",
+            "title": "*** Other Scottish football match thread, for anyone who gives a ****",
+            "source": "Jambos Kickback: 135400 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/872f6fad667f.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Quite right, Fraser, though some fans are still finding time to laugh at Hibs being stuck down near the bottom again.",
+          "graphic": {
+            "type": "headline",
+            "title": "To hibs.net - here is how we're feeling tonight ( merged )",
+            "source": "Jambos Kickback: 28500 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/3eb267181054.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Well, you can't blame them for enjoying that, but the real debate on the Jambos Kickback boards is all about getting Wouter Vrancken tied down on a long term contract extension.",
+          "graphic": {
+            "type": "headline",
+            "title": "The Wouter Vrancken Judgement Thread ( merged )",
+            "source": "Jambos Kickback: 7400 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/8f70d38860b7.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "The Hearts Standard lads were chatting with Rogers Mato after the Pafos game, and he reckons the squad is full of belief going into this weekend.",
+          "graphic": {
+            "type": "headline",
+            "title": "Goal hero Rogers Mato on his special Conference League moment | Pafos 0-2 Hearts",
+            "source": "Hearts Standard",
+            "icon": "mic"
+          },
+          "audio": "audio/24b215dea737.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "And rightly so, because the fans on the predictor threads are daring to dream about how far ahead we could be if we just keep this momentum going.",
+          "graphic": {
+            "type": "headline",
+            "title": "The Jambos Kickback Autumn 2026 SPFL Predictor competition",
+            "source": "Jambos Kickback: 1800 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/887ce8976c51.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Just try telling that to our supporters who are already worrying about refereeing controversies and past grievances resurfacing.",
+          "graphic": {
+            "type": "headline",
+            "title": "Cheated (Merged Threads)",
+            "source": "Jambos Kickback: 6100 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/2dd976bc6f40.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Our coverage here on Hearts News 24 continues right around the clock.",
+          "link": "outro",
+          "audio": "audio/45dc70d195b3.mp3"
+        }
+      ]
+    }
+  ],
+  "sidebar": {
+    "highlight": "Hearts",
+    "next": {
+      "date": "2026-12-20T14:30:00.000Z",
+      "home": "Rangers",
+      "away": "Hearts",
+      "competition": "Scottish Premiership"
+    },
+    "last": {
+      "home": "Pafos",
+      "away": "Hearts",
+      "homeScore": 0,
+      "awayScore": 2,
+      "competition": "UEFA Conference League",
+      "date": "2026-12-17T20:00:00.000Z"
+    },
+    "table": [
+      {
+        "pos": 1,
+        "team": "Rangers",
+        "played": 17,
+        "gd": 19,
+        "pts": 42
+      },
+      {
+        "pos": 2,
+        "team": "Celtic",
+        "played": 17,
+        "gd": 25,
+        "pts": 40
+      },
+      {
+        "pos": 3,
+        "team": "Hearts",
+        "played": 17,
+        "gd": 25,
+        "pts": 35
+      },
+      {
+        "pos": 4,
+        "team": "Falkirk",
+        "played": 19,
+        "gd": 3,
+        "pts": 26
+      },
+      {
+        "pos": 5,
+        "team": "Dundee Utd",
+        "played": 18,
+        "gd": -5,
+        "pts": 24
+      }
+    ],
+    "tableLong": [
+      {
+        "pos": 1,
+        "team": "Rangers",
+        "played": 17,
+        "gd": 19,
+        "pts": 42
+      },
+      {
+        "pos": 2,
+        "team": "Celtic",
+        "played": 17,
+        "gd": 25,
+        "pts": 40
+      },
+      {
+        "pos": 3,
+        "team": "Hearts",
+        "played": 17,
+        "gd": 25,
+        "pts": 35
+      },
+      {
+        "pos": 4,
+        "team": "Falkirk",
+        "played": 19,
+        "gd": 3,
+        "pts": 26
+      },
+      {
+        "pos": 5,
+        "team": "Dundee Utd",
+        "played": 18,
+        "gd": -5,
+        "pts": 24
+      },
+      {
+        "pos": 6,
+        "team": "St. Mirren",
+        "played": 19,
+        "gd": -14,
+        "pts": 23
+      },
+      {
+        "pos": 7,
+        "team": "Hibernian",
+        "played": 18,
+        "gd": -6,
+        "pts": 20
+      },
+      {
+        "pos": 8,
+        "team": "Motherwell",
+        "played": 19,
+        "gd": -7,
+        "pts": 20
+      },
+      {
+        "pos": 9,
+        "team": "St. Johnstone",
+        "played": 18,
+        "gd": -8,
+        "pts": 20
+      },
+      {
+        "pos": 10,
+        "team": "Dundee",
+        "played": 19,
+        "gd": -12,
+        "pts": 20
+      },
+      {
+        "pos": 11,
+        "team": "Kilmarnock",
+        "played": 19,
+        "gd": -13,
+        "pts": 19
+      },
+      {
+        "pos": 12,
+        "team": "Aberdeen",
+        "played": 18,
+        "gd": -7,
+        "pts": 18
+      }
+    ]
+  },
+  "desk": {
+    "features": [
+      "l51"
+    ],
+    "top": [
+      "s0b3800",
+      "s4f4d56",
+      "s12971e",
+      "s777c15"
+    ],
+    "lead": "s0b3800",
+    "transfers": [
+      "s43bbbf"
+    ],
+    "aired": [
+      "s777c15",
+      "s485379",
+      "s0c909e",
+      "l51",
+      "s43bbbf"
+    ],
+    "phase": "preview 2026-12-20T14:30:00.000Z Rangers v Hearts",
+    "day": "2026-12-19",
+    "kind": "full"
+  }
+}

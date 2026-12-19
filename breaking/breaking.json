@@ -1,0 +1,646 @@
+{
+  "version": 1,
+  "updated": "2026-12-17T21:57:51.144Z",
+  "packages": [
+    {
+      "id": "2026-12-17T20:00:00.000Z|period:ko1",
+      "kind": "ko1",
+      "publishedAt": "2026-12-17T20:02:38.944Z",
+      "kickOff": "2026-12-17T20:00:00.000Z",
+      "flash": "KICK-OFF",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ko1",
+          "kind": "breaking",
+          "title": "KICK-OFF",
+          "strap": "KICK-OFF: Pafos 0-0 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're under way in Pafos against Hearts. Let's go to Gregor Moffat at Alphamega Stadium.",
+              "audio": "audio/f5b7ab01387a.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ko1",
+          "kind": "breaking",
+          "title": "KICK-OFF",
+          "strap": "KICK-OFF: Pafos 0-0 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "We're under way here at Alphamega Stadium: Pafos against Hearts in the UEFA Conference League. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Pafos",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "UEFA Conference League",
+                "status": "KICK-OFF",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/282b102a59b6.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17T20:00:00.000Z|goal:away:Cláudio Braga:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-17T20:11:54.381Z",
+      "kickOff": "2026-12-17T20:00:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:away:Cláudio Braga:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Pafos 0-0 Hearts - Cláudio Braga 7'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in Pafos against Hearts. Let's go straight to Gregor Moffat at Alphamega Stadium.",
+              "audio": "audio/7681d56fcd92.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:away:Cláudio Braga:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Pafos 0-0 Hearts - Cláudio Braga 7'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's a goal for Hearts: Cláudio Braga from the penalty spot, on 7 minutes, and it's Pafos 0, Hearts 0. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Pafos",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "UEFA Conference League",
+                "status": "LIVE 7'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/075ccba08804.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17T20:00:00.000Z|period:ht",
+      "kind": "ht",
+      "publishedAt": "2026-12-17T20:53:10.946Z",
+      "kickOff": "2026-12-17T20:00:00.000Z",
+      "flash": "HALF TIME",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ht",
+          "kind": "breaking",
+          "title": "HALF TIME",
+          "strap": "HALF TIME: Pafos 0-1 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "It's half-time in Pafos against Hearts. Let's go to Gregor Moffat at Alphamega Stadium.",
+              "audio": "audio/6967e529e109.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ht",
+          "kind": "breaking",
+          "title": "HALF TIME",
+          "strap": "HALF TIME: Pafos 0-1 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's half-time here, and it's Pafos 0, Hearts 1. Pafos have had 60 per cent of the ball. On shots it's Pafos six, Hearts ten, and one to two on target. Back to you in the studio.",
+              "graphic": {
+                "type": "stats",
+                "home": "Pafos",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 1,
+                "competition": "UEFA Conference League",
+                "status": "HALF TIME",
+                "rows": [
+                  {
+                    "label": "POSSESSION",
+                    "home": 60,
+                    "away": 40,
+                    "percent": true
+                  },
+                  {
+                    "label": "SHOTS",
+                    "home": 6,
+                    "away": 10
+                  },
+                  {
+                    "label": "ON TARGET",
+                    "home": 1,
+                    "away": 2
+                  },
+                  {
+                    "label": "CORNERS",
+                    "home": 2,
+                    "away": 3
+                  },
+                  {
+                    "label": "SAVES",
+                    "home": 1,
+                    "away": 1
+                  },
+                  {
+                    "label": "FOULS",
+                    "home": 7,
+                    "away": 7
+                  }
+                ]
+              },
+              "audio": "audio/2af706fd138b.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17T20:00:00.000Z|period:ko2",
+      "kind": "ko2",
+      "publishedAt": "2026-12-17T21:10:33.845Z",
+      "kickOff": "2026-12-17T20:00:00.000Z",
+      "flash": "SECOND HALF",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ko2",
+          "kind": "breaking",
+          "title": "SECOND HALF",
+          "strap": "SECOND HALF: Pafos 0-1 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "The second half is under way in Pafos against Hearts. Let's go to Gregor Moffat at Alphamega Stadium.",
+              "audio": "audio/1228d100dbd2.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ko2",
+          "kind": "breaking",
+          "title": "SECOND HALF",
+          "strap": "SECOND HALF: Pafos 0-1 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "The second half is under way here, and it's Pafos 0, Hearts 1. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Pafos",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 1,
+                "competition": "UEFA Conference League",
+                "status": "SECOND HALF",
+                "homeScorers": [],
+                "awayScorers": [
+                  "Braga 7' pen"
+                ]
+              },
+              "audio": "audio/a4d7cca7be05.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17T20:00:00.000Z|goal:away:R. Mato:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-17T21:50:28.992Z",
+      "kickOff": "2026-12-17T20:00:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:away:R. Mato:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Pafos 0-0 Hearts - R. Mato 86'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in Pafos against Hearts. Let's go straight to Gregor Moffat at Alphamega Stadium.",
+              "audio": "audio/7681d56fcd92.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:away:R. Mato:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Pafos 0-0 Hearts - R. Mato 86'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's a goal for Hearts: R. Mato, on 86 minutes, and it's Pafos 0, Hearts 0. The Pafos goalkeeper has been kept busy, with eight saves. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Pafos",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "UEFA Conference League",
+                "status": "LIVE 86'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/79cb1eb34fc9.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17T20:00:00.000Z|period:ft",
+      "kind": "ft",
+      "publishedAt": "2026-12-17T21:57:51.144Z",
+      "kickOff": "2026-12-17T20:00:00.000Z",
+      "flash": "FULL TIME",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ft",
+          "kind": "breaking",
+          "title": "FULL TIME",
+          "strap": "FULL TIME: Pafos 0-2 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "It's full time in Pafos against Hearts. Let's go to Gregor Moffat at Alphamega Stadium.",
+              "audio": "audio/748068458e16.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ft",
+          "kind": "breaking",
+          "title": "FULL TIME",
+          "strap": "FULL TIME: Pafos 0-2 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's full time here, and it's Pafos 0, Hearts 2. Pafos have had 60 per cent of the ball. On shots it's Pafos sixteen, Hearts 23, and two to nine on target. The Pafos goalkeeper has been kept busy, with eight saves. Back to you in the studio.",
+              "graphic": {
+                "type": "stats",
+                "home": "Pafos",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 2,
+                "competition": "UEFA Conference League",
+                "status": "FULL TIME",
+                "rows": [
+                  {
+                    "label": "POSSESSION",
+                    "home": 60,
+                    "away": 40,
+                    "percent": true
+                  },
+                  {
+                    "label": "SHOTS",
+                    "home": 16,
+                    "away": 23
+                  },
+                  {
+                    "label": "ON TARGET",
+                    "home": 2,
+                    "away": 9
+                  },
+                  {
+                    "label": "CORNERS",
+                    "home": 4,
+                    "away": 5
+                  },
+                  {
+                    "label": "SAVES",
+                    "home": 8,
+                    "away": 2
+                  },
+                  {
+                    "label": "FOULS",
+                    "home": 15,
+                    "away": 18
+                  }
+                ]
+              },
+              "audio": "audio/f852cd0d73b1.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
