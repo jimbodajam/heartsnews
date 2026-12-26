@@ -1,0 +1,647 @@
+{
+  "version": 1,
+  "updated": "2026-12-20T16:28:49.971Z",
+  "packages": [
+    {
+      "id": "2026-12-20T14:30:00.000Z|period:ht",
+      "kind": "ht",
+      "publishedAt": "2026-12-20T15:22:29.376Z",
+      "kickOff": "2026-12-20T14:30:00.000Z",
+      "flash": "HALF TIME",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ht",
+          "kind": "breaking",
+          "title": "HALF TIME",
+          "strap": "HALF TIME: Rangers 2-0 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "It's half-time in Rangers against Hearts. Let's go to Gregor Moffat at Ibrox Stadium.",
+              "audio": "audio/40bc4faef984.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ht",
+          "kind": "breaking",
+          "title": "HALF TIME",
+          "strap": "HALF TIME: Rangers 2-0 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's half-time here, and it's Rangers 2, Hearts 0. Possession has been all but even. On shots it's Rangers eleven, Hearts three, and one to none on target. Hearts have yet to have a shot on target. Back to you in the studio.",
+              "graphic": {
+                "type": "stats",
+                "home": "Rangers",
+                "away": "Hearts",
+                "homeScore": 2,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "HALF TIME",
+                "rows": [
+                  {
+                    "label": "POSSESSION",
+                    "home": 49,
+                    "away": 51,
+                    "percent": true
+                  },
+                  {
+                    "label": "SHOTS",
+                    "home": 11,
+                    "away": 3
+                  },
+                  {
+                    "label": "ON TARGET",
+                    "home": 1,
+                    "away": 0
+                  },
+                  {
+                    "label": "CORNERS",
+                    "home": 3,
+                    "away": 2
+                  },
+                  {
+                    "label": "SAVES",
+                    "home": 0,
+                    "away": 0
+                  },
+                  {
+                    "label": "FOULS",
+                    "home": 4,
+                    "away": 9
+                  }
+                ]
+              },
+              "audio": "audio/23003936005e.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20T14:30:00.000Z|period:ko2",
+      "kind": "ko2",
+      "publishedAt": "2026-12-20T15:37:34.060Z",
+      "kickOff": "2026-12-20T14:30:00.000Z",
+      "flash": "SECOND HALF",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ko2",
+          "kind": "breaking",
+          "title": "SECOND HALF",
+          "strap": "SECOND HALF: Rangers 2-0 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "The second half is under way in Rangers against Hearts. Let's go to Gregor Moffat at Ibrox Stadium.",
+              "audio": "audio/33ca80b52700.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ko2",
+          "kind": "breaking",
+          "title": "SECOND HALF",
+          "strap": "SECOND HALF: Rangers 2-0 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "The second half is under way here, and it's Rangers 2, Hearts 0. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Rangers",
+                "away": "Hearts",
+                "homeScore": 2,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "SECOND HALF",
+                "homeScorers": [
+                  "Fagan-Walcott 14' og",
+                  "Raskin 19'"
+                ],
+                "awayScorers": []
+              },
+              "audio": "audio/0f438fde20e4.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20T14:30:00.000Z|goal:home:Kim Min-Su:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-20T15:50:37.927Z",
+      "kickOff": "2026-12-20T14:30:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:home:Kim Min-Su:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Rangers 0-0 Hearts - Kim Min-Su 55'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in Rangers against Hearts. Let's go straight to Gregor Moffat at Ibrox Stadium.",
+              "audio": "audio/fa12fe9f3250.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:home:Kim Min-Su:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Rangers 0-0 Hearts - Kim Min-Su 55'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's a goal for Rangers: Kim Min-Su, on 55 minutes, and it's Rangers 0, Hearts 0. Hearts have yet to have a shot on target. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Rangers",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "LIVE 55'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/f827b41753ef.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20T14:30:00.000Z|goal:home:R. Naderi:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-20T15:51:08.060Z",
+      "kickOff": "2026-12-20T14:30:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:home:R. Naderi:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Rangers 0-0 Hearts - R. Naderi 56'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in Rangers against Hearts. Let's go straight to Gregor Moffat at Ibrox Stadium.",
+              "audio": "audio/fa12fe9f3250.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:home:R. Naderi:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Rangers 0-0 Hearts - R. Naderi 56'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's a goal for Rangers: R. Naderi, on 56 minutes, and it's Rangers 0, Hearts 0. Hearts have yet to have a shot on target. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Rangers",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "LIVE 56'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/9d3d5ac77be7.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20T14:30:00.000Z|goal:away:M. Fagan-Walcott:1",
+      "kind": "goal",
+      "publishedAt": "2026-12-20T16:10:43.539Z",
+      "kickOff": "2026-12-20T14:30:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:away:M. Fagan-Walcott:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Rangers 0-0 Hearts - M. Fagan-Walcott 77'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in Rangers against Hearts. Let's go straight to Gregor Moffat at Ibrox Stadium.",
+              "audio": "audio/fa12fe9f3250.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:away:M. Fagan-Walcott:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Rangers 0-0 Hearts - M. Fagan-Walcott 77'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's a goal for Hearts: M. Fagan-Walcott, on 77 minutes, and it's Rangers 0, Hearts 0. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Rangers",
+                "away": "Hearts",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "LIVE 77'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/89b856787d90.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20T14:30:00.000Z|period:ft",
+      "kind": "ft",
+      "publishedAt": "2026-12-20T16:28:49.971Z",
+      "kickOff": "2026-12-20T14:30:00.000Z",
+      "flash": "FULL TIME",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ft",
+          "kind": "breaking",
+          "title": "FULL TIME",
+          "strap": "FULL TIME: Rangers 4-1 Hearts",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "It's full time in Rangers against Hearts. Let's go to Gregor Moffat at Ibrox Stadium.",
+              "audio": "audio/fb65d9d1ac18.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ft",
+          "kind": "breaking",
+          "title": "FULL TIME",
+          "strap": "FULL TIME: Rangers 4-1 Hearts",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's full time here, and it's Rangers 4, Hearts 1. Hearts have had 55 per cent of the ball. On shots it's Rangers nineteen, Hearts seven, and four to two on target. Back to you in the studio.",
+              "graphic": {
+                "type": "stats",
+                "home": "Rangers",
+                "away": "Hearts",
+                "homeScore": 4,
+                "awayScore": 1,
+                "competition": "Scottish Premiership",
+                "status": "FULL TIME",
+                "rows": [
+                  {
+                    "label": "POSSESSION",
+                    "home": 45,
+                    "away": 55,
+                    "percent": true
+                  },
+                  {
+                    "label": "SHOTS",
+                    "home": 19,
+                    "away": 7
+                  },
+                  {
+                    "label": "ON TARGET",
+                    "home": 4,
+                    "away": 2
+                  },
+                  {
+                    "label": "CORNERS",
+                    "home": 5,
+                    "away": 5
+                  },
+                  {
+                    "label": "SAVES",
+                    "home": 1,
+                    "away": 1
+                  },
+                  {
+                    "label": "FOULS",
+                    "home": 12,
+                    "away": 16
+                  }
+                ]
+              },
+              "audio": "audio/ade86a2ceafe.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
