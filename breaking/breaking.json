@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "updated": "2027-01-02T15:18:47.686Z",
+  "packages": [
+    {
+      "id": "2027-01-02T15:00:00.000Z|lineup",
+      "kind": "lineup",
+      "publishedAt": "2027-01-02T14:30:31.151Z",
+      "kickOff": "2027-01-02T15:00:00.000Z",
+      "flash": "TEAM NEWS",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "ross",
+          "formerIds": [
+            "ally"
+          ],
+          "name": "Ross Dunbar",
+          "role": "Transfer Centre",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_lewis"
+          },
+          "persona": "Transfer Centre reporter, 26. Tactics nerd: talks about pressing triggers, inverted full-backs, xG and progressive carries. Obsessed with Fantasy Premier League and the SPFL fantasy game, always picking 'differentials'. Loves a rumour, gets excited quickly, winds Fraser up on purpose. Supports VAR.",
+          "leanings": [
+            "trusts the numbers over reputation, when there are numbers to go on",
+            "gets excited by every new signing and is quick to call a rumour a done deal",
+            "backs the manager's tactical ideas, especially the press and the inverted full-backs"
+          ],
+          "look": {
+            "skin": "#c98e6a",
+            "hair": "#1a1416",
+            "hairStyle": "quiff",
+            "suit": "#3a3d4a",
+            "shirt": "#c9d6ea",
+            "tie": "#e0b13a"
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-lineup",
+          "kind": "breaking",
+          "title": "TEAM NEWS",
+          "strap": "TEAM NEWS: Hearts v Kilmarnock",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "The Hearts team to face Kilmarnock is in. Ross has it on the big screen.",
+              "audio": "audio/58ea7e988b13.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-wall-lineup",
+          "kind": "breaking",
+          "title": "TEAM NEWS",
+          "strap": "TEAM NEWS: Hearts v Kilmarnock",
+          "scene": "videowall",
+          "presenters": [
+            "ross"
+          ],
+          "lines": [
+            {
+              "speaker": "ross",
+              "text": "Here's the Hearts team to face Kilmarnock, and how they're expected to line up.",
+              "audio": "audio/304a52acdbed.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "In goal, number 1, Beau Reus.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Beau Reus",
+                "number": 1,
+                "position": "Goalkeeper",
+                "face": "faces/beau-reus.png"
+              },
+              "audio": "audio/8f6db8f68fdd.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "At the back, number 23, Jordi Altena.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Jordi Altena",
+                "number": 23,
+                "position": "Defender",
+                "face": "faces/jordi-altena.png"
+              },
+              "audio": "audio/09f7a0111aa5.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 64, Malachi Fagan-Walcott.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Malachi Fagan-Walcott",
+                "number": 64,
+                "position": "Defender",
+                "face": "faces/malachi-fagan-walcott.png",
+                "isNew": true
+              },
+              "audio": "audio/f93763d290fc.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 5, the captain, Jamie McCart.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Jamie McCart",
+                "number": 5,
+                "position": "Defender",
+                "face": "faces/jamie-mccart.png",
+                "captain": true
+              },
+              "audio": "audio/40c8b9e61483.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 2, Christian Borchgrevink.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Christian Borchgrevink",
+                "number": 2,
+                "position": "Defender",
+                "face": "faces/christian-borchgrevink.png",
+                "isNew": true
+              },
+              "audio": "audio/800f4983ef22.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Then, number 78, Laurent Mendy.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Laurent Mendy",
+                "number": 78,
+                "position": "Defensive Midfielder",
+                "face": "faces/laurent-mendy.png"
+              },
+              "audio": "audio/b972c98836f8.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 12, Tom Renaud.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Tom Renaud",
+                "number": 12,
+                "position": "Defensive Midfielder",
+                "face": "faces/tom-renaud.png",
+                "isNew": true
+              },
+              "audio": "audio/16822086592c.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Then, number 29, Sabah Kerjota.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Sabah Kerjota",
+                "number": 29,
+                "position": "Attacking Midfielder",
+                "face": "faces/sabah-kerjota.png"
+              },
+              "audio": "audio/005cb24cc80f.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 19, Sabri Guendouz.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Sabri Guendouz",
+                "number": 19,
+                "position": "Attacking Midfielder",
+                "face": "faces/sabri-guendouz.png"
+              },
+              "audio": "audio/55fb44ef8f05.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Number 20, Leart Kabashi.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Leart Kabashi",
+                "number": 20,
+                "position": "Attacking Midfielder",
+                "face": "faces/leart-kabashi.png",
+                "isNew": true
+              },
+              "audio": "audio/fc0d257ce048.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "Up front, number 10, Cláudio Braga.",
+              "graphic": {
+                "type": "player",
+                "team": "Hearts",
+                "name": "Cláudio Braga",
+                "number": 10,
+                "position": "Striker",
+                "face": "faces/claudio-braga.png"
+              },
+              "audio": "audio/a06747c0c30a.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "They're expected to line up in a 4-2-3-1, with four changes from the side that started against St. Johnstone: Fagan-Walcott, Borchgrevink, Renaud and Kabashi come in for Findlay, Kingsley, McEntee and Kaboré.",
+              "graphic": {
+                "type": "formation",
+                "label": "EXPECTED",
+                "team": "Hearts",
+                "formation": "4-2-3-1",
+                "rows": [
+                  [
+                    "Reus"
+                  ],
+                  [
+                    "Altena",
+                    "Fagan-Walcott",
+                    "McCart",
+                    "Borchgrevink"
+                  ],
+                  [
+                    "Mendy",
+                    "Renaud"
+                  ],
+                  [
+                    "Kerjota",
+                    "Guendouz",
+                    "Kabashi"
+                  ],
+                  [
+                    "Cláudio Braga"
+                  ]
+                ],
+                "ours": true,
+                "changes": [
+                  "Fagan-Walcott",
+                  "Borchgrevink",
+                  "Renaud",
+                  "Kabashi"
+                ]
+              },
+              "audio": "audio/40784a5c556b.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "By our count, there could be a milestone today. Jordi Altena needs one more appearance to reach fifty for Hearts.",
+              "audio": "audio/fc42cd758265.mp3"
+            },
+            {
+              "speaker": "ross",
+              "text": "On the bench: Ba-Sy, Aron Benjaminsen, Findlay, Fulton, Kaboré, Kingsley, Magnússon, JJ Williams and Wilson. Back to you in the studio.",
+              "graphic": {
+                "type": "bench",
+                "team": "Hearts",
+                "players": [
+                  {
+                    "name": "Ba-Sy",
+                    "number": 77,
+                    "face": "faces/amadou-ba-sy.png"
+                  },
+                  {
+                    "name": "Aron Benjaminsen",
+                    "number": 27,
+                    "face": "faces/aron-benjaminsen.png"
+                  },
+                  {
+                    "name": "Findlay",
+                    "number": 17,
+                    "face": "faces/stuart-findlay.png"
+                  },
+                  {
+                    "name": "Fulton",
+                    "number": 30,
+                    "face": "faces/ryan-fulton.png"
+                  },
+                  {
+                    "name": "Kaboré",
+                    "number": 11,
+                    "face": "faces/landry-kabore.png"
+                  },
+                  {
+                    "name": "Kingsley",
+                    "number": 3,
+                    "face": "faces/stephen-kingsley.png"
+                  },
+                  {
+                    "name": "Magnússon",
+                    "number": 22,
+                    "face": "faces/tomas-magnusson.png"
+                  },
+                  {
+                    "name": "JJ Williams",
+                    "number": 9,
+                    "face": "faces/jj-williams.png"
+                  },
+                  {
+                    "name": "Wilson",
+                    "number": 21,
+                    "face": "faces/james-wilson.png"
+                  }
+                ]
+              },
+              "audio": "audio/434ef03fbf1a.mp3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02T15:00:00.000Z|period:ko1",
+      "kind": "ko1",
+      "publishedAt": "2027-01-02T15:06:44.244Z",
+      "kickOff": "2027-01-02T15:00:00.000Z",
+      "flash": "KICK-OFF",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-period:ko1",
+          "kind": "breaking",
+          "title": "KICK-OFF",
+          "strap": "KICK-OFF: Hearts 0-0 Kilmarnock",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're under way in Hearts against Kilmarnock. Let's go to Gregor Moffat at Tynecastle Park.",
+              "audio": "audio/2eac5f7056c1.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-period:ko1",
+          "kind": "breaking",
+          "title": "KICK-OFF",
+          "strap": "KICK-OFF: Hearts 0-0 Kilmarnock",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "We're under way here at Tynecastle Park: Hearts against Kilmarnock in the Scottish Premiership. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Hearts",
+                "away": "Kilmarnock",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "KICK-OFF",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/827c76638d1e.mp3"
+            }
+          ]
+        }
+      ],
+      "weather": {
+        "sky": "clear",
+        "windy": false,
+        "tempC": 2.4,
+        "place": "Tynecastle Park",
+        "at": "2027-01-02T15:06:44.076Z",
+        "phrase": "dry and bright, 2 degrees",
+        "numbers": [
+          2
+        ]
+      }
+    },
+    {
+      "id": "2027-01-02T15:00:00.000Z|goal:home:N. Mantl:1",
+      "kind": "goal",
+      "publishedAt": "2027-01-02T15:18:47.686Z",
+      "kickOff": "2027-01-02T15:00:00.000Z",
+      "flash": "GOAL",
+      "presenters": [
+        {
+          "id": "isla",
+          "name": "Isla Brodie",
+          "role": "Presenter",
+          "voice": "female",
+          "tts": {
+            "voice": "bf_emma"
+          },
+          "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+          "look": {
+            "build": "female",
+            "skin": "#e8b796",
+            "hair": "#8a4b2a",
+            "hairStyle": "bob",
+            "suit": "#2b3160",
+            "shirt": "#f2efe6"
+          }
+        },
+        {
+          "id": "gregor",
+          "name": "Gregor Moffat",
+          "role": "At the ground",
+          "voice": "male",
+          "tts": {
+            "voice": "bm_daniel",
+            "speed": 1.1
+          },
+          "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+          "look": {
+            "skin": "#e6ad8c",
+            "hair": "#a39d94",
+            "hairStyle": "short",
+            "suit": "#3c5068",
+            "shirt": "#c9d6ea",
+            "tie": "#26262e",
+            "coat": true,
+            "scarf": "#6d1a2a",
+            "headset": true
+          }
+        }
+      ],
+      "segments": [
+        {
+          "id": "breaking-desk-goal:home:N. Mantl:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Hearts 0-0 Kilmarnock - N. Mantl 12'",
+          "scene": "desk",
+          "presenters": [
+            "isla"
+          ],
+          "lines": [
+            {
+              "speaker": "isla",
+              "text": "We're getting news of a goal in Hearts against Kilmarnock. Let's go straight to Gregor Moffat at Tynecastle Park.",
+              "audio": "audio/88a800f31d04.mp3"
+            }
+          ]
+        },
+        {
+          "id": "breaking-ground-goal:home:N. Mantl:1",
+          "kind": "breaking",
+          "title": "GOAL",
+          "strap": "GOAL: Hearts 0-0 Kilmarnock - N. Mantl 12'",
+          "scene": "pitchside",
+          "presenters": [
+            "gregor"
+          ],
+          "lines": [
+            {
+              "speaker": "gregor",
+              "text": "It's a goal for Hearts: an own goal by N. Mantl, on 12 minutes, and it's Hearts 0, Kilmarnock 0. Back to you in the studio.",
+              "graphic": {
+                "type": "result",
+                "home": "Hearts",
+                "away": "Kilmarnock",
+                "homeScore": 0,
+                "awayScore": 0,
+                "competition": "Scottish Premiership",
+                "status": "LIVE 12'",
+                "homeScorers": [],
+                "awayScorers": []
+              },
+              "audio": "audio/7c53f3f26dc6.mp3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

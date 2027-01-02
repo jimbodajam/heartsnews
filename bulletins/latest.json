@@ -1,0 +1,1234 @@
+{
+  "version": 1,
+  "generatedAt": "2027-01-02T15:00:46.148Z",
+  "generatedBy": "Gemini (gemini-flash-lite-latest), checked by Gemini (gemini-flash-lite-latest)",
+  "channel": {
+    "name": "HEARTS NEWS 24",
+    "club": "Heart of Midlothian",
+    "colours": {
+      "primary": "#6d1a2a",
+      "secondary": "#f2efe6",
+      "accent": "#e0b13a"
+    }
+  },
+  "presenters": [
+    {
+      "id": "isla",
+      "name": "Isla Brodie",
+      "role": "Presenter",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_emma"
+      },
+      "persona": "Lead anchor, early 40s, from Edinburgh. Calm, precise, quietly funny. Keeps the show moving and reins in the pundits with a dry one-liner when they get carried away. Never gives her own opinion on football.",
+      "look": {
+        "build": "female",
+        "skin": "#e8b796",
+        "hair": "#8a4b2a",
+        "hairStyle": "bob",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "fraser",
+      "name": "Fraser Lennox",
+      "role": "Presenter",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_george"
+      },
+      "persona": "Co-anchor and resident old-timer, 61. Came through the Hearts youth ranks in the 1980s but never made the first team, and has watched from the Wheatfield Stand ever since. Old school: hates VAR with a passion, distrusts xG and 'laptop football', rates grit, wingers who beat their man, and centre-halves who head it. Nostalgic about the Jim Jefferies era and the 1998 Scottish Cup. Gruff but warm, prone to 'in my day'. Reads the news straight; his opinions come out in discussion.",
+      "leanings": [
+        "always backs the academy players and anyone who came through the ranks",
+        "sceptical of the manager's in-game changes and late substitutions",
+        "rates a centre-half who heads it over one who plays it out from the back",
+        "VAR is ruining the game"
+      ],
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#b9b4ad",
+        "hairStyle": "bald",
+        "glasses": true,
+        "suit": "#26262e",
+        "shirt": "#f2efe6",
+        "tie": "#6d1a2a"
+      }
+    },
+    {
+      "id": "ross",
+      "formerIds": [
+        "ally"
+      ],
+      "name": "Ross Dunbar",
+      "role": "Transfer Centre",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_lewis"
+      },
+      "persona": "Transfer Centre reporter, 26. Tactics nerd: talks about pressing triggers, inverted full-backs, xG and progressive carries. Obsessed with Fantasy Premier League and the SPFL fantasy game, always picking 'differentials'. Loves a rumour, gets excited quickly, winds Fraser up on purpose. Supports VAR.",
+      "leanings": [
+        "trusts the numbers over reputation, when there are numbers to go on",
+        "gets excited by every new signing and is quick to call a rumour a done deal",
+        "backs the manager's tactical ideas, especially the press and the inverted full-backs"
+      ],
+      "look": {
+        "skin": "#c98e6a",
+        "hair": "#1a1416",
+        "hairStyle": "quiff",
+        "suit": "#3a3d4a",
+        "shirt": "#c9d6ea",
+        "tie": "#e0b13a"
+      }
+    },
+    {
+      "id": "kirsty",
+      "name": "Kirsty Reid",
+      "role": "Match Analyst",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_isabella"
+      },
+      "persona": "Match analyst, 34, former Hearts Women midfielder. Straight-talking and evidence-led, explains the game clearly without jargon. Champions the women's team, and is the voice of reason between Fraser and Ross.",
+      "leanings": [
+        "evidence first: won't judge a player on one game",
+        "cautious about rushing players back from injury",
+        "always makes the case for Hearts Women getting more attention"
+      ],
+      "look": {
+        "build": "female",
+        "skin": "#8d5a3b",
+        "hair": "#2a1a14",
+        "hairStyle": "long",
+        "glasses": true,
+        "suit": "#6d1a2a",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "gregor",
+      "name": "Gregor Moffat",
+      "role": "At the ground",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_daniel",
+        "speed": 1.1
+      },
+      "persona": "Pitchside reporter, late 50s, from Kirkcaldy. Forty years on the road and has been to every ground in Scotland. Only appears live from the ground on matchdays, from the press seats among the home support. Breathless when the ball hits the net ('oh, he's caught that sweetly!'), always finds a word for the weather and the pies, and always hands back with 'back to you in the studio'.",
+      "look": {
+        "skin": "#e6ad8c",
+        "hair": "#a39d94",
+        "hairStyle": "short",
+        "suit": "#3c5068",
+        "shirt": "#c9d6ea",
+        "tie": "#26262e",
+        "coat": true,
+        "scarf": "#6d1a2a",
+        "headset": true
+      }
+    },
+    {
+      "id": "vo-lily",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_lily"
+      },
+      "look": {
+        "skin": "#e8b796",
+        "hair": "#8a4b2a",
+        "hairStyle": "long",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-alice",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "female",
+      "tts": {
+        "voice": "bf_alice"
+      },
+      "look": {
+        "skin": "#e8b796",
+        "hair": "#2a1a14",
+        "hairStyle": "bob",
+        "suit": "#2b3160",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-daniel",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_daniel"
+      },
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#3a2a20",
+        "hairStyle": "short",
+        "suit": "#26262e",
+        "shirt": "#f2efe6"
+      }
+    },
+    {
+      "id": "vo-fable",
+      "name": "Voiceover",
+      "role": "Advert",
+      "voice": "male",
+      "tts": {
+        "voice": "bm_fable"
+      },
+      "look": {
+        "skin": "#f0c4a0",
+        "hair": "#3a2a20",
+        "hairStyle": "short",
+        "suit": "#26262e",
+        "shirt": "#f2efe6"
+      }
+    }
+  ],
+  "ticker": [
+    "Heart of Midlothian vs Kilmarnock: Confirmed Lineups & Match Prediction - Oddschecker",
+    "Transfer news LIVE as Rangers, Celtic plus Hearts, Hibs and Aberdeen target new signings - Daily Record",
+    "Hearts v Kilmarnock LIVE: Team news soon, Vargas to leave permanently - Hearts Standard",
+    "Hearts set for £700,000 transfer deal - Edinburgh Evening News",
+    "Hearts vs Kilmarnock predictions today (3pm KO): Hearts to brush aside Kilmarnock at Tynecastle - Squawka",
+    "Heart of Midlothian vs Kilmarnock - beIN SPORTS",
+    "Hearts v Kilmarnock injury news: Eight players out and two doubtful for Tynecastle - Edinburgh Evening News",
+    "Jordi Altena: Hearts Felt Celtic ‘Must Become Champions’ - Celts Are Here",
+    "Next: Aberdeen v Hearts - Saturday"
+  ],
+  "segments": [
+    {
+      "id": "headlines",
+      "kind": "headlines",
+      "title": "The Headlines",
+      "strap": "Heart of Midlothian vs Kilmarnock: Confirmed Lineups & Match…",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Good afternoon and welcome to Hearts News 24. We are live with team news and updates as Hearts take on Kilmarnock at Tynecastle Park.",
+          "link": "welcome",
+          "audio": "audio/26998fcf8673.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "The confirmed lineups are in as Heart of Midlothian face Kilmarnock this afternoon in the Scottish Premiership. Both sides are looking to secure crucial points in Edinburgh as the match gets under way at Tynecastle.",
+          "graphic": {
+            "type": "headline",
+            "title": "Heart of Midlothian vs Kilmarnock: Confirmed Lineups & Match Prediction",
+            "source": "Oddschecker",
+            "icon": "ball"
+          },
+          "audio": "audio/ad0af8ba5706.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "The Edinburgh Evening News reports that Hearts are set for a six-figure transfer deal worth seven hundred thousand pounds. This significant investment is expected to be finalised soon at Tynecastle Park.",
+          "graphic": {
+            "type": "frontpage",
+            "outlet": "evening-news",
+            "paper": "Evening News",
+            "headline": "Hearts set for £700,000 transfer deal"
+          },
+          "audio": "audio/26409456e34a.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "The Edinburgh Evening News highlights a heavy injury toll for the first Premiership game of 2027. Eight players are currently out and two remain doubtful for the squad as they host Kilmarnock.",
+          "graphic": {
+            "type": "frontpage",
+            "outlet": "evening-news",
+            "paper": "Evening News",
+            "headline": "Hearts v Kilmarnock injury news: Eight players out and two doubtful for Tynecastle"
+          },
+          "audio": "audio/2a9e1864646e.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Still to come today, we have the latest from the Transfer Centre with Ross, and Kirsty joins us at the Match Centre with all the live updates from Tynecastle.",
+          "link": "comingUp",
+          "audio": "audio/423df758bb2c.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-s48580c",
+      "kind": "story",
+      "title": "Wouter Vrancken details what his side have to do to be a 'top team': St Johnstone 0-0 Hearts",
+      "strap": "Wouter Vrancken details what his side have to do to be a 'top team':…",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Back to our top story, Fraser. Wouter Vrancken has been reflecting on that goalless draw against St Johnstone, and what it takes for Hearts to reach that top tier.",
+          "graphic": {
+            "type": "headline",
+            "title": "Wouter Vrancken details what his side have to do to be a 'top team': St Johnstone 0-0 Hearts",
+            "source": "Hearts Standard (YouTube)",
+            "icon": "mic",
+            "face": "faces/wouter-vrancken.png"
+          },
+          "audio": "audio/5060981a9167.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Well Isla, as I said before, clean sheets matter more when away possession is poor. Vrancken knows they lacked quality on the ball in the build-up and around the box.",
+          "graphic": {
+            "type": "result",
+            "home": "St Johnstone",
+            "away": "Hearts",
+            "homeScore": 0,
+            "awayScore": 0,
+            "competition": "MATCH REPORT"
+          },
+          "audio": "audio/b28881a57142.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "He pointed to missed chances, didn't he? Particularly from Saba in the second half.",
+          "audio": "audio/b82e52db0f0e.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "He did, and that is what separates a top team from the rest. When your passing isn't clicking, you have to be clinical and take those big moments.",
+          "audio": "audio/3c5a3bd9912f.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Hearts Standard highlighted the defensive solidity though, especially with that fifth clean sheet in the league since the international break.",
+          "audio": "audio/9f7205025ead.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "That defensive base is vital, but losing players during the match disrupted their rhythm. They need squad stability and fitness updates to keep pushing forward.",
+          "audio": "audio/0e1b29d1d2c5.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Let's go over to Kirsty in the Match Centre.",
+          "link": "handover",
+          "audio": "audio/4f5a91932ba5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "kind": "match",
+      "title": "Match Centre",
+      "strap": "LIVE: Hearts v Kilmarnock",
+      "scene": "touchscreen",
+      "presenters": [
+        "kirsty"
+      ],
+      "lines": [
+        {
+          "speaker": "kirsty",
+          "text": "As of 15:00 on Saturday the 2nd of January 2027, our Scottish Premiership match against Kilmarnock is under way with the score not yet available.",
+          "graphic": {
+            "type": "headline",
+            "title": "Hearts v Kilmarnock: in progress",
+            "source": "Scottish Premiership",
+            "icon": "whistle"
+          },
+          "audio": "audio/4335294159d8.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Hearts are third in the league on 39 points, 12 behind leaders Rangers.",
+          "graphic": {
+            "type": "table",
+            "title": "League Table",
+            "highlight": "Hearts",
+            "rows": [
+              {
+                "pos": 1,
+                "team": "Rangers",
+                "played": 20,
+                "gd": 28,
+                "pts": 51
+              },
+              {
+                "pos": 2,
+                "team": "Celtic",
+                "played": 20,
+                "gd": 29,
+                "pts": 47
+              },
+              {
+                "pos": 3,
+                "team": "Hearts",
+                "played": 20,
+                "gd": 23,
+                "pts": 39
+              },
+              {
+                "pos": 4,
+                "team": "Dundee Utd",
+                "played": 21,
+                "gd": -4,
+                "pts": 30
+              },
+              {
+                "pos": 5,
+                "team": "Falkirk",
+                "played": 21,
+                "gd": 3,
+                "pts": 27
+              },
+              {
+                "pos": 6,
+                "team": "Dundee",
+                "played": 22,
+                "gd": -15,
+                "pts": 24
+              },
+              {
+                "pos": 7,
+                "team": "Motherwell",
+                "played": 21,
+                "gd": -6,
+                "pts": 22
+              },
+              {
+                "pos": 8,
+                "team": "St. Johnstone",
+                "played": 20,
+                "gd": -7,
+                "pts": 22
+              },
+              {
+                "pos": 9,
+                "team": "Aberdeen",
+                "played": 21,
+                "gd": -9,
+                "pts": 22
+              },
+              {
+                "pos": 10,
+                "team": "Hibernian",
+                "played": 20,
+                "gd": -8,
+                "pts": 21
+              },
+              {
+                "pos": 11,
+                "team": "Kilmarnock",
+                "played": 21,
+                "gd": -16,
+                "pts": 21
+              },
+              {
+                "pos": 12,
+                "team": "St. Mirren",
+                "played": 21,
+                "gd": -18,
+                "pts": 21
+              }
+            ]
+          },
+          "audio": "audio/eb0f37241fb1.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Our next fixture is away to Aberdeen in the Scottish Premiership on Saturday the 9th of January at 3pm.",
+          "graphic": {
+            "type": "fixtures",
+            "title": "Coming Up",
+            "fixtures": [
+              {
+                "date": "2027-01-09T15:00:00.000Z",
+                "home": "Aberdeen",
+                "away": "Hearts",
+                "competition": "Scottish Premiership"
+              },
+              {
+                "date": "2027-01-12T19:45:00.000Z",
+                "home": "Dundee Utd",
+                "away": "Hearts",
+                "competition": "Scottish Premiership"
+              },
+              {
+                "date": "2027-01-16T15:00:00.000Z",
+                "home": "Hearts",
+                "away": "Cumbernauld C.",
+                "competition": "Scottish Cup"
+              }
+            ]
+          },
+          "audio": "audio/31c0d3cb6f42.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Turning our focus now to Hearts Women, I am joined by Isla to look back at a historic year.",
+          "link": "handover",
+          "audio": "audio/cd31a8bcc1e7.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-s10b532",
+      "kind": "story",
+      "title": "Hearts Women: CHAMPIONS, A year to remember 🥂♥️",
+      "strap": "Hearts Women: CHAMPIONS, A year to remember 🥂♥️",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "kirsty"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "More now on our second in-depth piece, turning our focus back to Hearts Women and their historic title-winning year, Kirsty.",
+          "graphic": {
+            "type": "headline",
+            "title": "Hearts Women: CHAMPIONS, A year to remember 🥂♥️",
+            "source": "Hearts TV (YouTube)",
+            "icon": "mic"
+          },
+          "audio": "audio/cd0fb5f92e9d.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "As we have reported, the squad captured the SWPL trophy following years of hard work, a magnificent achievement for the club.",
+          "audio": "audio/fb4540e30620.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Hearts TV has been looking back at the journey, including those memorable European matches in Denmark and San Sebastian.",
+          "audio": "audio/b58596d2396f.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "That Champions League experience is invaluable, and as Chloe Arthur noted, playing technical opponents makes everyone a better player.",
+          "audio": "audio/083d3cda6225.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "And there were plenty of changes along the way, weren't there?",
+          "audio": "audio/9d541ba59403.mp3"
+        },
+        {
+          "speaker": "kirsty",
+          "text": "Indeed, with Andy Thomson stepping in as manager and key additions like Ellen Dolan arriving in January, the whole squad has stepped up another level.",
+          "audio": "audio/05f3e74aa87c.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-sd276c4",
+      "kind": "story",
+      "title": "Match Report: St Johnstone 0-0 Hearts",
+      "strap": "Match Report: St Johnstone 0-0 Hearts",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "ross"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Let's return to the recent draw against St Johnstone, and Ross, we saw Beau Reus secure that crucial clean sheet.",
+          "graphic": {
+            "type": "headline",
+            "title": "Match Report: St Johnstone 0-0 Hearts",
+            "source": "heartsfc.co.uk",
+            "icon": "ball"
+          },
+          "audio": "audio/bea33934960a.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "Heartsfc.co.uk reported on Reus saving that late penalty from St Johnstone's Josh Campbell to earn the point.",
+          "graphic": {
+            "type": "result",
+            "home": "St Johnstone",
+            "away": "Hearts",
+            "homeScore": 0,
+            "awayScore": 0,
+            "competition": "Scottish Premiership",
+            "homeScorers": [],
+            "awayScorers": []
+          },
+          "audio": "audio/8ba386d5d50d.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Wouter Vrancken made four changes for that match at McDiarmid Park.",
+          "audio": "audio/b8bc77b54304.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "Yes, Stephen Kingsley returned alongside Oisin McEntee, Stu Findlay, and Sabri Guendouz to bolster the defensive resilience.",
+          "audio": "audio/b07424ac295b.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "And looking ahead, what comes next for the squad?",
+          "audio": "audio/a9de87c53043.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "We travel to face Aberdeen next Saturday at three in the afternoon in the Scottish Premiership.",
+          "audio": "audio/c7bd770f6722.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "We'll take a short break now. Stay with us.",
+          "audio": "audio/096929773bc7.mp3"
+        }
+      ]
+    },
+    {
+      "id": "adverts-1",
+      "kind": "adverts",
+      "title": "Back after the break",
+      "strap": "",
+      "scene": "advert",
+      "presenters": [],
+      "lines": [
+        {
+          "speaker": "vo-lily",
+          "text": "Fancy a day out in Gorgie that doesn't involve a forty-minute queue for a pie?",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-0.png"
+          },
+          "audio": "audio/d9cbb1c00301.mp3"
+        },
+        {
+          "speaker": "vo-lily",
+          "text": "Come and meet the pigs, the goats and the rest of the gang at Gorgie Farm, a proper community farm right here in the city.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-1.png"
+          },
+          "audio": "audio/60081b798db6.mp3"
+        },
+        {
+          "speaker": "vo-lily",
+          "text": "Gorgie Farm. The only kids in Gorgie who are happy on a Monday.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-farm",
+            "brand": "Gorgie Farm",
+            "tagline": "A proper community farm in the middle of the city",
+            "small": "Gorgie Road, Edinburgh",
+            "art": "pig",
+            "colours": {
+              "bg": "#2f6b2f",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-farm-0.png"
+          },
+          "audio": "audio/6e0a309a65e2.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Ninety minutes of shouting at the referee builds up an appetite.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-0.png"
+          },
+          "audio": "audio/4a6f35de793d.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Whether it's a fish supper after the final whistle or a chippy on a cold Tuesday night, Gorgie Fish Bar has got you covered.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-1.png"
+          },
+          "audio": "audio/dbd330f5a1cf.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Salt and sauce? Of course. This is Edinburgh.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-1.png"
+          },
+          "audio": "audio/97bba4694c68.mp3"
+        },
+        {
+          "speaker": "vo-fable",
+          "text": "Gorgie Fish Bar. Battered, never beaten.",
+          "graphic": {
+            "type": "advert",
+            "id": "gorgie-fish-bar",
+            "brand": "Gorgie Fish Bar",
+            "tagline": "Battered, never beaten",
+            "small": "Gorgie, Edinburgh",
+            "art": "fish",
+            "colours": {
+              "bg": "#1f4e79",
+              "fg": "#f2efe6",
+              "accent": "#f5d76e"
+            },
+            "photo": "breaks/gorgie-fish-bar-0.png"
+          },
+          "audio": "audio/89f1ec84edc6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "transfers",
+      "kind": "transfers",
+      "title": "Transfer Centre",
+      "strap": "Transfer window closes in 31 days",
+      "scene": "transfer",
+      "presenters": [
+        "ross"
+      ],
+      "lines": [
+        {
+          "speaker": "ross",
+          "text": "Welcome back to Hearts News 24.",
+          "audio": "audio/5e0d9d41ff27.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "Welcome back to the Transfer Centre. The January transfer window is open and we have thirty-one days left for clubs to get their business done.",
+          "graphic": {
+            "type": "headline",
+            "title": "Transfer window closes in 31 days",
+            "icon": "contract"
+          },
+          "audio": "audio/d7fd14262695.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "As we have been reporting, Hearts are set for a six-figure transfer deal worth seven hundred thousand pounds, which is expected to be finalised at Tynecastle Park.",
+          "graphic": {
+            "type": "transfer",
+            "player": "Unconfirmed",
+            "from": "Unknown",
+            "to": "Hearts",
+            "status": "talks"
+          },
+          "audio": "audio/7d12b2f90fd8.mp3"
+        },
+        {
+          "speaker": "ross",
+          "text": "French midfielder Laurent Mendy has been speaking about his targets for the year twenty twenty-seven and his new video role at the club.",
+          "graphic": {
+            "type": "transfer",
+            "player": "Laurent Mendy",
+            "from": "Unknown",
+            "to": "Hearts",
+            "status": "done"
+          },
+          "audio": "audio/cb000f5cdc2a.mp3"
+        }
+      ]
+    },
+    {
+      "id": "story-sf48efa",
+      "kind": "story",
+      "title": "SATF: On The Whistle - St Johnstone 0-0 Hearts",
+      "strap": "SATF: On The Whistle - St Johnstone 0-0 Hearts",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Staying with the build-up to today's match, let's look back at that goalless draw in Perth with Scarves Around The Funnel.",
+          "graphic": {
+            "type": "headline",
+            "title": "SATF: On The Whistle - St Johnstone 0-0 Hearts",
+            "source": "Scarves Around The Funnel (YouTube)",
+            "icon": "mic",
+            "face": "faces/beau-reus.png"
+          },
+          "audio": "audio/1f0785016a76.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Well Isla, we played a full season's worth of games with ten players missing, and now squad tiredness is really catching up with us.",
+          "audio": "audio/805ba781a894.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "The show reported several injuries coming out of McDiarmid Park. How much is that stretching the squad?",
+          "audio": "audio/8d623d05c94e.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Mato is out injured and Oshin MacIntyre picked up a lower left leg issue. We are running on fumes.",
+          "audio": "audio/46b1a39b602c.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Time for a quick break. Don't go anywhere.",
+          "audio": "audio/c7bef062bb81.mp3"
+        }
+      ]
+    },
+    {
+      "id": "adverts-2",
+      "kind": "adverts",
+      "title": "Back after the break",
+      "strap": "",
+      "scene": "advert",
+      "presenters": [],
+      "lines": [
+        {
+          "speaker": "vo-alice",
+          "text": "From the Wheatfield to the Roseburn, look the part on matchday.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/5794e725d5ef.mp3"
+        },
+        {
+          "speaker": "vo-alice",
+          "text": "Shirts, scarves, hats and gifts for every Jambo, young and old. Find them at the Hearts Club Store at Tynecastle Park, or online any time.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/a16a662cd46b.mp3"
+        },
+        {
+          "speaker": "vo-alice",
+          "text": "The Hearts Club Store. Wear your heart on your sleeve.",
+          "graphic": {
+            "type": "advert",
+            "id": "club-store",
+            "brand": "Hearts Club Store",
+            "tagline": "Wear your heart on your sleeve",
+            "small": "Tynecastle Park and online",
+            "art": "shirt",
+            "colours": {
+              "bg": "#6d1a2a",
+              "fg": "#f2efe6",
+              "accent": "#e0b13a"
+            }
+          },
+          "audio": "audio/40edbf8660ce.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "Between two cemeteries on Angle Park Terrace, there's a pub that's been pouring pints since Victorian times.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-0.png"
+          },
+          "audio": "audio/877e22afb2f9.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "The sign says the Athletic Arms. But nobody in Gorgie calls it that. It's the Diggers, after the gravediggers who used to stop in for one after a shift.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-0.png"
+          },
+          "audio": "audio/2d0d8bc78c3e.mp3"
+        },
+        {
+          "speaker": "vo-daniel",
+          "text": "The Diggers. Dead good pints.",
+          "graphic": {
+            "type": "advert",
+            "id": "the-diggers",
+            "brand": "The Diggers",
+            "tagline": "Dead good pints",
+            "small": "The Athletic Arms, Angle Park Terrace",
+            "art": "pint",
+            "colours": {
+              "bg": "#2a1d14",
+              "fg": "#f2e6c9",
+              "accent": "#d9a441"
+            },
+            "photo": "breaks/the-diggers-1.png"
+          },
+          "audio": "audio/f3aba3cd2cd6.mp3"
+        }
+      ]
+    },
+    {
+      "id": "fans",
+      "kind": "fans",
+      "title": "Fan Zone",
+      "strap": "What the supporters are saying",
+      "scene": "desk",
+      "presenters": [
+        "isla",
+        "fraser"
+      ],
+      "lines": [
+        {
+          "speaker": "isla",
+          "text": "Welcome back to Hearts News 24.",
+          "audio": "audio/4d3404cb226c.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "The Jambos are tuned into the action at Tynecastle while keeping a close eye on the wider league table as the winter window heats up.",
+          "graphic": {
+            "type": "sentiment",
+            "score": 0.4,
+            "topics": [
+              "Tynecastle atmosphere",
+              "Transfer window business",
+              "Injury recovery cycles"
+            ]
+          },
+          "audio": "audio/30dd97dc7c0a.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Well Isla, looking across the forums today, there is plenty of chatter about how important it is to keep our young academy talent involved instead of seeing them drift away.",
+          "graphic": {
+            "type": "headline",
+            "title": "***The official Heart of Midlothian Winter transfer window thread 2027***",
+            "source": "Jambos Kickback: 4100 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/626902421511.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "And I see some supporters on the other side of the city are already crunching the numbers on their own data specialists and recruitment costs, Fraser.",
+          "graphic": {
+            "type": "headline",
+            "title": "To hibs.net - here is how we're feeling tonight ( merged )",
+            "source": "Jambos Kickback: 29400 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/ca6cf948e114.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "Aye, well, the Hearts Standard lads were making a fair point on their show this week about how squad injuries tend to come in cycles over a season, which we are certainly seeing right now.",
+          "graphic": {
+            "type": "headline",
+            "title": "A poor performance and the first blank of the league season | St Johnstone 0-0 Hearts",
+            "source": "Hearts Standard",
+            "icon": "mic"
+          },
+          "audio": "audio/41ecd870fcb3.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Though as the injury update thread points out, everyone is hoping the treatment room clears out nicely once we get past this hectic festive schedule.",
+          "graphic": {
+            "type": "headline",
+            "title": "Injuries/ Ready to play (update thread)",
+            "source": "Jambos Kickback: 4400 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/77c8b0fbaa28.mp3"
+        },
+        {
+          "speaker": "fraser",
+          "text": "It all comes back to having a proper settled squad. As I said last week, player fitness updates are absolutely crucial for maintaining any kind of stability through the winter months.",
+          "graphic": {
+            "type": "headline",
+            "title": "Injuries/ Ready to play (update thread)",
+            "source": "Jambos Kickback: 4400 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/c478d1987efd.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Let us hope the boys on the pitch can provide a bit more certainty than the internet pundits manage, Fraser.",
+          "graphic": {
+            "type": "headline",
+            "title": "English Premier League ( merged )",
+            "source": "Jambos Kickback: 22400 replies",
+            "icon": "chat"
+          },
+          "audio": "audio/a2a782c88ac8.mp3"
+        },
+        {
+          "speaker": "isla",
+          "text": "Our coverage here on Hearts News 24 continues around the clock.",
+          "link": "outro",
+          "audio": "audio/e96397744b84.mp3"
+        }
+      ]
+    }
+  ],
+  "sidebar": {
+    "highlight": "Hearts",
+    "next": {
+      "date": "2027-01-09T15:00:00.000Z",
+      "home": "Aberdeen",
+      "away": "Hearts",
+      "competition": "Scottish Premiership"
+    },
+    "last": {
+      "home": "St. Johnstone",
+      "away": "Hearts",
+      "homeScore": 0,
+      "awayScore": 0,
+      "competition": "Scottish Premiership",
+      "date": "2026-12-30T19:45:00.000Z"
+    },
+    "table": [
+      {
+        "pos": 1,
+        "team": "Rangers",
+        "played": 20,
+        "gd": 28,
+        "pts": 51
+      },
+      {
+        "pos": 2,
+        "team": "Celtic",
+        "played": 20,
+        "gd": 29,
+        "pts": 47
+      },
+      {
+        "pos": 3,
+        "team": "Hearts",
+        "played": 20,
+        "gd": 23,
+        "pts": 39
+      },
+      {
+        "pos": 4,
+        "team": "Dundee Utd",
+        "played": 21,
+        "gd": -4,
+        "pts": 30
+      },
+      {
+        "pos": 5,
+        "team": "Falkirk",
+        "played": 21,
+        "gd": 3,
+        "pts": 27
+      }
+    ],
+    "tableLong": [
+      {
+        "pos": 1,
+        "team": "Rangers",
+        "played": 20,
+        "gd": 28,
+        "pts": 51
+      },
+      {
+        "pos": 2,
+        "team": "Celtic",
+        "played": 20,
+        "gd": 29,
+        "pts": 47
+      },
+      {
+        "pos": 3,
+        "team": "Hearts",
+        "played": 20,
+        "gd": 23,
+        "pts": 39
+      },
+      {
+        "pos": 4,
+        "team": "Dundee Utd",
+        "played": 21,
+        "gd": -4,
+        "pts": 30
+      },
+      {
+        "pos": 5,
+        "team": "Falkirk",
+        "played": 21,
+        "gd": 3,
+        "pts": 27
+      },
+      {
+        "pos": 6,
+        "team": "Dundee",
+        "played": 22,
+        "gd": -15,
+        "pts": 24
+      },
+      {
+        "pos": 7,
+        "team": "Motherwell",
+        "played": 21,
+        "gd": -6,
+        "pts": 22
+      },
+      {
+        "pos": 8,
+        "team": "St. Johnstone",
+        "played": 20,
+        "gd": -7,
+        "pts": 22
+      },
+      {
+        "pos": 9,
+        "team": "Aberdeen",
+        "played": 21,
+        "gd": -9,
+        "pts": 22
+      },
+      {
+        "pos": 10,
+        "team": "Hibernian",
+        "played": 20,
+        "gd": -8,
+        "pts": 21
+      },
+      {
+        "pos": 11,
+        "team": "Kilmarnock",
+        "played": 21,
+        "gd": -16,
+        "pts": 21
+      },
+      {
+        "pos": 12,
+        "team": "St. Mirren",
+        "played": 21,
+        "gd": -18,
+        "pts": 21
+      }
+    ]
+  },
+  "desk": {
+    "features": [
+      "s48580c",
+      "s10b532",
+      "sd276c4",
+      "sf48efa"
+    ],
+    "top": [
+      "s9d57ff",
+      "s7d277a",
+      "sdd8585",
+      "sf7feee"
+    ],
+    "lead": "s9d57ff",
+    "transfers": [
+      "s7d277a",
+      "sf7feee",
+      "s244218"
+    ],
+    "aired": [
+      "s9d57ff",
+      "sf7feee",
+      "s8cced5",
+      "s48580c",
+      "s10b532",
+      "sd276c4",
+      "sf48efa",
+      "s244218"
+    ],
+    "phase": "live 2027-01-02T15:00:00.000Z Hearts v Kilmarnock",
+    "day": "2027-01-02",
+    "kind": "full"
+  }
+}
